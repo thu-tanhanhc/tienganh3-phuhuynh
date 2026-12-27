@@ -88,12 +88,12 @@ export function FlashcardsTab({ unit }: FlashcardsTabProps) {
             className="perspective-1000 w-full cursor-pointer select-none"
           >
             <div
-              className={`relative w-full min-h-[340px] sm:min-h-[360px] transition-transform duration-500 transform-style-3d ${
+              className={`relative w-full min-h-[420px] sm:min-h-[395px] transition-transform duration-500 transform-style-3d ${
                 flippedDeck ? 'rotate-y-180' : ''
               }`}
             >
               {/* FRONT SIDE */}
-              <div className="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-sky-200 shadow-md p-6 sm:p-8 flex flex-col items-center justify-between text-center">
+              <div className="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-sky-200 shadow-md p-5 sm:p-8 flex flex-col items-center justify-between text-center">
                 <div className="w-full flex items-center justify-between">
                   <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide bg-sky-100 text-sky-800">
                     Mặt trước • Tiếng Anh
@@ -128,7 +128,7 @@ export function FlashcardsTab({ unit }: FlashcardsTabProps) {
               </div>
 
               {/* BACK SIDE */}
-              <div className="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl border-2 border-emerald-300 shadow-md p-6 sm:p-8 flex flex-col items-center justify-between text-center">
+              <div className="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl border-2 border-emerald-300 shadow-md p-5 sm:p-8 flex flex-col items-center justify-between text-center">
                 <div className="w-full flex items-center justify-between">
                   <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide bg-emerald-200 text-emerald-900">
                     Mặt sau • Nghĩa & Ví dụ

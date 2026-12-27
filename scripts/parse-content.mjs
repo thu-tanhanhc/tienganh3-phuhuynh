@@ -187,7 +187,10 @@ function parseUnit(block) {
     }
   }
 
-  // 5. Chant / Song
+  if (phonicsLines.length) {
+    // Also clean inline backticks in phonicsTip
+    phonicsTip = phonicsTip.replace(/`([^`]+)`/g, '“$1”');
+  }
   const chantHeading = subSections[5]?.heading || '';
   const chantTitleMatch = chantHeading.match(/\((.+)\)$/);
   const chantTitle = chantTitleMatch ? chantTitleMatch[1].trim() : chantHeading;
@@ -228,7 +231,7 @@ function parseUnit(block) {
     .split('\n')
     .map((l) => l.trim())
     .filter((l) => l.startsWith('- '))
-    .map((l) => l.slice(2).trim());
+    .map((l) => l.slice(2).replace(/`([^`]+)`/g, '“$1”').trim());
 
   const quoteLines = parentBody
     .split('\n')
@@ -317,7 +320,7 @@ function parseReview(block) {
     units: meta.units,
     textbookInfo: sgkMatch ? sgkMatch[1].trim() : '',
     story: storyMatch ? storyMatch[1].trim() : '',
-    focus: focusMatch ? focusMatch[1].trim() : '',
+    focus: focusMatch ? focusMatch[1].replace(/`([^`]+)`/g, '“$1”').trim() : '',
     checklist,
   };
 }

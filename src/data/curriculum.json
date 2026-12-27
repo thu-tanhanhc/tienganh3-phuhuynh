@@ -158,7 +158,7 @@
             "sentence": "Hello, Nam."
           }
         ],
-        "tip": "Nhắc bé bật rõ âm /s/ ở cuối từ `thanks` và âm /s/ ở cuối từ `nice` (không đọc thành 'thanh' hay 'nai')."
+        "tip": "Nhắc bé bật rõ âm /s/ ở cuối từ “thanks” và âm /s/ ở cuối từ “nice” (không đọc thành 'thanh' hay 'nai')."
       },
       "chant": {
         "title": "Chant: Hello (Trang 10)",
@@ -277,8 +277,8 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3 (Nghe & bấm thẻ): Mở mục Từ vựng, cho con bấm loa nghe và đọc theo 2 lần mỗi từ, chú ý âm cuối của `thanks`, `nice`.",
-          "Phút 4–7 (Đóng vai 2 câu): Ba/mẹ đóng vai cô giáo hoặc bạn Nam nói câu `Hello. I'm...` / `How are you?` (có thể bấm nút loa mẫu trên web để phát thay giọng ba mẹ) rồi cho con đáp lại.",
+          "Phút 1–3 (Nghe & bấm thẻ): Mở mục Từ vựng, cho con bấm loa nghe và đọc theo 2 lần mỗi từ, chú ý âm cuối của “thanks”, “nice”.",
+          "Phút 4–7 (Đóng vai 2 câu): Ba/mẹ đóng vai cô giáo hoặc bạn Nam nói câu “Hello. I'm...” / “How are you?” (có thể bấm nút loa mẫu trên web để phát thay giọng ba mẹ) rồi cho con đáp lại.",
           "Phút 8–10 (Chơi Mini-Quiz): Cho con tự bấm trả lời 5 câu hỏi nhanh và khen ngợi khi đạt từ 4/5 sao."
         ],
         "aiPrompt": "Bạn là một người bạn lớp 3 thân thiện tên Nam. Hãy đóng vai trò chuyện bằng tiếng Anh cực kỳ đơn giản với bé 8 tuổi theo Unit 1 (chào hỏi: Hello/Hi, I'm..., Nice to meet you, How are you?, Fine thank you, Bye). Nói chậm từng câu ngắn, khen ngợi bé sau mỗi lượt và chỉ dùng từ vựng lớp 3."
@@ -395,7 +395,7 @@
             "sentence": "Hello, Peter."
           }
         ],
-        "tip": "Phân biệt âm /p/ bật hơi ở `Peter` và luyện đọc rõ các chữ cái dễ nhầm khi đánh vần như G (/dʒiː/) – J (/dʒeɪ/), E (/iː/) – I (/aɪ/)."
+        "tip": "Phân biệt âm /p/ bật hơi ở “Peter” và luyện đọc rõ các chữ cái dễ nhầm khi đánh vần như G (/dʒiː/) – J (/dʒeɪ/), E (/iː/) – I (/aɪ/)."
       },
       "chant": {
         "title": "Song: The alphabet song (Trang 13)",
@@ -631,7 +631,7 @@
             "sentence": "Yes, it is."
           }
         ],
-        "tip": "Chú ý âm cuối /s/ trong `this`, `yes`, `it's` và âm /t/ ở cuối `that`, `isn't`."
+        "tip": "Chú ý âm cuối /s/ trong “this”, “yes”, “it's” và âm /t/ ở cuối “that”, “isn't”."
       },
       "chant": {
         "title": "Chant: Is that Nam? (Trang 22)",
@@ -747,7 +747,7 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Cho con nghe Flashcards, nhấn mạnh sự khác nhau giữa `this` (chỉ gần) và `that` (chỉ xa).",
+          "Phút 1–3: Cho con nghe Flashcards, nhấn mạnh sự khác nhau giữa “this” (chỉ gần) và “that” (chỉ xa).",
           "Phút 4–7: Mở ảnh chụp lớp hoặc ảnh gia đình, chỉ vào từng người và cố tình đoán sai vài lần (VD: 'Is that Tony?') để con nói 'No, it isn't. It's...'.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
@@ -872,7 +872,7 @@
             "sentence": "I'm six years old."
           }
         ],
-        "tip": "Rèn bé đọc rõ âm cuối /v/ của `five` (không đọc 'phai') và âm /ks/ ở cuối `six` (không đọc 'sích')."
+        "tip": "Rèn bé đọc rõ âm cuối /v/ của “five” (không đọc 'phai') và âm /ks/ ở cuối “six” (không đọc 'sích')."
       },
       "chant": {
         "title": "Song: Let's count from one to ten (Trang 27)",
@@ -987,7 +987,7 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Cho con giơ ngón tay đếm ngược xuôi từ `one` đến `ten`, đặc biệt nghe kỹ `five` và `six`.",
+          "Phút 1–3: Cho con giơ ngón tay đếm ngược xuôi từ “one” đến “ten”, đặc biệt nghe kỹ “five” và “six”.",
           "Phút 4–7: Ba mẹ giơ bất kỳ số ngón tay nào từ 1–10 rồi hỏi 'How old are you?' để con trả lời nhanh 'I'm ... years old'.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
@@ -1098,7 +1098,7 @@
             "sentence": "Yes, it is."
           }
         ],
-        "tip": "Phân biệt rõ `friend` (1 bạn, không có s) và `friends` (từ 2 bạn trở lên, phải có âm /z/ cuối từ)."
+        "tip": "Phân biệt rõ “friend” (1 bạn, không có s) và “friends” (từ 2 bạn trở lên, phải có âm /z/ cuối từ)."
       },
       "chant": {
         "title": "Chant: Who's that? (Trang 34)",
@@ -1214,8 +1214,8 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Cho con nghe Flashcards, giải thích ngắn: 1 bạn dùng `friend`, từ 2 bạn trở lên dùng `they` và `friends`.",
-          "Phút 4–7: Cho con kể tên 2 người bạn thân nhất ở lớp bằng mẫu câu `... and ... are my friends.`",
+          "Phút 1–3: Cho con nghe Flashcards, giải thích ngắn: 1 bạn dùng “friend”, từ 2 bạn trở lên dùng “they” và “friends”.",
+          "Phút 4–7: Cho con kể tên 2 người bạn thân nhất ở lớp bằng mẫu câu “... and ... are my friends.”",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy luyện Unit 5 với bé lớp 3. Hỏi bé về 2 người bạn thân bằng mẫu câu 'Who are they?' và 'Are they your friends?'. Khen bé khi bé nói đúng số nhiều 'friends' và 'Yes, they are / No, they aren't'."
@@ -1367,7 +1367,7 @@
             "sentence": "May I sit down?"
           }
         ],
-        "tip": "Luyện nói nối âm nhẹ nhàng ở `stand up`, `sit down`, `come in` và đọc đúng âm /k/ của `come` (không đọc là 'xăm')."
+        "tip": "Luyện nói nối âm nhẹ nhàng ở “stand up”, “sit down”, “come in” và đọc đúng âm /k/ của “come” (không đọc là 'xăm')."
       },
       "chant": {
         "title": "Song: Come in and sit down (Trang 44)",
@@ -1485,7 +1485,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Cho con nghe Flashcards các động tác lớp học.",
-          "Phút 4–7 (Chơi trò 'Simon says'): Ba mẹ bấm loa phát ngẫu nhiên các lệnh (`Stand up`, `Sit down`, `Open your book`, `Close your book`, `Be quiet`) để con làm động tác theo cực vui!",
+          "Phút 4–7 (Chơi trò 'Simon says'): Ba mẹ bấm loa phát ngẫu nhiên các lệnh (“Stand up”, “Sit down”, “Open your book”, “Close your book”, “Be quiet”) để con làm động tác theo cực vui!",
           "Phút 8–10: Con tập xin phép 2 câu 'May I go out?' / 'May I come in?' rồi làm Mini-Quiz."
         ],
         "aiPrompt": "Hãy chơi trò 'Simon says' bằng tiếng Anh với bé lớp 3 theo Unit 6 (stand up, sit down, open/close your book, come here, be quiet) và luyện 2 câu xin phép 'May I come in/go out?'. Mỗi lượt chỉ ra 1 lệnh ngắn."
@@ -1623,7 +1623,7 @@
             "sentence": "Look at the school."
           }
         ],
-        "tip": "Lưu ý chữ `g` trong `gym` đọc là /dʒ/ ('dim') chứ không phải /g/; nhớ bật âm cuối /dʒ/ của `large` và /ld/ của `old`."
+        "tip": "Lưu ý chữ “g” trong “gym” đọc là /dʒ/ ('dim') chứ không phải /g/; nhớ bật âm cuối /dʒ/ của “large” và /ld/ của “old”."
       },
       "chant": {
         "title": "Chant: Is your school new? (Trang 50)",
@@ -1878,7 +1878,7 @@
             "sentence": "These are pens."
           }
         ],
-        "tip": "Nhắc bé đặt nhẹ đầu lưỡi giữa hai hàm răng khi đọc `this`, `that`, `these`, `those` và nhớ đọc âm cuối `-s` khi nói số nhiều (`books`, `pens`, `rulers`)."
+        "tip": "Nhắc bé đặt nhẹ đầu lưỡi giữa hai hàm răng khi đọc “this”, “that”, “these”, “those” và nhớ đọc âm cuối “-s” khi nói số nhiều (“books”, “pens”, “rulers”)."
       },
       "chant": {
         "title": "Chant: Look! Look! Look! (Trang 56)",
@@ -1995,7 +1995,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Cho con lấy trực tiếp cặp sách và hộp bút thật đặt lên bàn học.",
-          "Phút 4–7: Ba mẹ chỉ vào 1 đồ vật (để gần hoặc xa) rồi đến 2–3 đồ vật để con tập nói đúng cặp `This is / That's` (1 cái) và `These are / Those are` (từ 2 cái trở lên).",
+          "Phút 4–7: Ba mẹ chỉ vào 1 đồ vật (để gần hoặc xa) rồi đến 2–3 đồ vật để con tập nói đúng cặp “This is / That's” (1 cái) và “These are / Those are” (từ 2 cái trở lên).",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy chơi trò 'Khám phá cặp sách' với bé lớp 3 theo Unit 8 (pen, pencil, rubber, ruler, pencil case, notebook, school bag). Giúp bé phân biệt số ít (This/That is) và số nhiều (These/Those are)."
@@ -2147,7 +2147,7 @@
             "sentence": "It's orange."
           }
         ],
-        "tip": "Chú ý âm cuối /t/ ở `white`, /k/ ở `black`, /d/ ở `red` và âm /dʒ/ ở cuối `orange`."
+        "tip": "Chú ý âm cuối /t/ ở “white”, /k/ ở “black”, /d/ ở “red” và âm /dʒ/ ở cuối “orange”."
       },
       "chant": {
         "title": "Chant: What colour is it? (Trang 62)",
@@ -2416,7 +2416,7 @@
             "sentence": "I like skating."
           }
         ],
-        "tip": "Rèn tổ hợp phụ âm đầu /bl/ trong `blind` và /sk/ trong `skating`, `skipping` (đọc liền hơi, không thêm âm 'ờ' ở giữa)."
+        "tip": "Rèn tổ hợp phụ âm đầu /bl/ trong “blind” và /sk/ trong “skating”, “skipping” (đọc liền hơi, không thêm âm 'ờ' ở giữa)."
       },
       "chant": {
         "title": "Chant: What do you do at break time? (Trang 68)",
@@ -2672,7 +2672,7 @@
             "sentence": "My grandmother's fifty-five years old."
           }
         ],
-        "tip": "Phân biệt rõ `He's` (nam: ông, bố, anh/em trai) và `She's` (nữ: bà, mẹ, chị/em gái); luyện âm /br/ và /gr/ không đọc tách rời."
+        "tip": "Phân biệt rõ “He's” (nam: ông, bố, anh/em trai) và “She's” (nữ: bà, mẹ, chị/em gái); luyện âm /br/ và /gr/ không đọc tách rời."
       },
       "chant": {
         "title": "Chant: How old is he? (Trang 10)",
@@ -2788,7 +2788,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Nghe Flashcards 6 thành viên gia đình.",
-          "Phút 4–7: Mở 1 tấm ảnh gia đình thật trên điện thoại, cho con chỉ vào từng người và nói 2 câu: `He's/She's my...` và tuổi thật của người đó.",
+          "Phút 4–7: Mở 1 tấm ảnh gia đình thật trên điện thoại, cho con chỉ vào từng người và nói 2 câu: “He's/She's my...” và tuổi thật của người đó.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy trò chuyện với bé lớp 3 về gia đình theo Unit 11 (grandfather, grandmother, father, mother, brother, sister). Hỏi 'Who's that?' và 'How old is your father/mother?' để bé tập dùng đúng He's và She's."
@@ -2926,7 +2926,7 @@
             "sentence": "Is there a bathroom?"
           }
         ],
-        "tip": "Nhắc bé đọc rõ âm /tʃ/ ở giữa từ `kitchen` và thổi nhẹ âm /θ/ của `bathroom` (không đọc thành 'bát rum')."
+        "tip": "Nhắc bé đọc rõ âm /tʃ/ ở giữa từ “kitchen” và thổi nhẹ âm /θ/ của “bathroom” (không đọc thành 'bát rum')."
       },
       "chant": {
         "title": "Chant: Is there a garden? (Trang 16)",
@@ -3043,7 +3043,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Nghe Flashcards tên các phòng trong nhà.",
-          "Phút 4–7 (Tour thăm nhà 2 phút): Cho con đi một vòng chỉ vào phòng khách, bếp, phòng ngủ, sân/vườn nhà mình và nói `This is the living room / kitchen...`.",
+          "Phút 4–7 (Tour thăm nhà 2 phút): Cho con đi một vòng chỉ vào phòng khách, bếp, phòng ngủ, sân/vườn nhà mình và nói “This is the living room / kitchen...”.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy hỏi thăm về ngôi nhà của bé lớp 3 theo Unit 12 (living room, kitchen, bathroom, bedroom, dining room, garden, yard, pond, fence, gate). Hỏi câu 'Is there a...?' để bé trả lời Yes, there is / No, there isn't."
@@ -3181,7 +3181,7 @@
             "sentence": "Where's the ball?"
           }
         ],
-        "tip": "Lưu ý phân biệt `Where's` (cho 1 vật -> trả lời `It's`) và `Where are` (cho nhiều vật -> trả lời `They're`)."
+        "tip": "Lưu ý phân biệt “Where's” (cho 1 vật -> trả lời “It's”) và “Where are” (cho nhiều vật -> trả lời “They're”)."
       },
       "chant": {
         "title": "Song: The poster and the ball (Trang 19)",
@@ -3298,7 +3298,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Nghe Flashcards đồ vật phòng ngủ và 4 giới từ (on, under, near, behind).",
-          "Phút 4–7 (Giấu quả bóng/quyển vở): Ba mẹ đặt 1 quyển vở lên bàn (`on`), xuống gầm ghế (`under`), sau cửa (`behind`) rồi hỏi 'Where's the book?' để con đáp nhanh.",
+          "Phút 4–7 (Giấu quả bóng/quyển vở): Ba mẹ đặt 1 quyển vở lên bàn (“on”), xuống gầm ghế (“under”), sau cửa (“behind”) rồi hỏi 'Where's the book?' để con đáp nhanh.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy chơi trò 'Tìm đồ vật trong phòng ngủ' với bé lớp 3 theo Unit 13 (poster, bed, chair, picture, coat, ball + on, under, near, behind). Dùng cả 'Where's...?' và 'Where are...?'."
@@ -3436,7 +3436,7 @@
             "sentence": "There's a cup on the table."
           }
         ],
-        "tip": "Lưu ý `cupboard` đọc là /ˈkʌbəd/ (âm 'p' bị câm, không đọc là 'cắp-bo'); sau `How many` danh từ luôn ở dạng số nhiều có `-s`."
+        "tip": "Lưu ý “cupboard” đọc là /ˈkʌbəd/ (âm 'p' bị câm, không đọc là 'cắp-bo'); sau “How many” danh từ luôn ở dạng số nhiều có “-s”."
       },
       "chant": {
         "title": "Chant: How many desks? (Trang 28)",
@@ -3552,7 +3552,7 @@
       "parentGuide": {
         "steps": [
           "Phút 1–3: Nghe Flashcards các đồ vật trong phòng (sofa, fan, door, window, mirror, wardrobe, cup).",
-          "Phút 4–7 (Đếm đồ trong phòng khách): Ba mẹ cùng con đếm xem nhà mình có bao nhiêu cửa sổ, quạt, ghế, cốc và nói `How many fans are there? — There are...`.",
+          "Phút 4–7 (Đếm đồ trong phòng khách): Ba mẹ cùng con đếm xem nhà mình có bao nhiêu cửa sổ, quạt, ghế, cốc và nói “How many fans are there? — There are...”.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy giúp bé lớp 3 luyện Unit 14 bằng trò chơi đếm đồ vật trong phòng (doors, windows, chairs, fans, cups, maps, mirrors). Hỏi bé 'Are there any...?' và 'How many ... are there?'."
@@ -3697,7 +3697,7 @@
             "sentence": "Do you have a ship?"
           }
         ],
-        "tip": "Phân biệt rõ cặp ngữ pháp quan trọng của lớp 3: `I/You have` (hỏi `Do you have...?`) và `He/She has` (hỏi `Does he/she have...?`)."
+        "tip": "Phân biệt rõ cặp ngữ pháp quan trọng của lớp 3: “I/You have” (hỏi “Do you have...?”) và “He/She has” (hỏi “Does he/she have...?”)."
       },
       "chant": {
         "title": "Chant: Do you have a doll? (Trang 34)",
@@ -3952,7 +3952,7 @@
             "sentence": "My parrot is in the garden."
           }
         ],
-        "tip": "Lưu ý đặc biệt trong SGK trang 40: `a goldfish` -> `two goldfish` (từ `goldfish` KHÔNG thêm `-s/-es` ở số nhiều)."
+        "tip": "Lưu ý đặc biệt trong SGK trang 40: “a goldfish” -> “two goldfish” (từ “goldfish” KHÔNG thêm “-s/-es” ở số nhiều)."
       },
       "chant": {
         "title": "Song: Do you have any pets? (Trang 43)",
@@ -4068,8 +4068,8 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Nghe Flashcards 5 loài thú cưng và nhắc mẹo nhớ `two goldfish` (không thêm s).",
-          "Phút 4–7: Hỏi con về vật nuôi nhà mình hoặc nhà hàng xóm ('Do you have any dogs/cats?'), kết hợp đố vị trí bằng `next to` và `in front of`.",
+          "Phút 1–3: Nghe Flashcards 5 loài thú cưng và nhắc mẹo nhớ “two goldfish” (không thêm s).",
+          "Phút 4–7: Hỏi con về vật nuôi nhà mình hoặc nhà hàng xóm ('Do you have any dogs/cats?'), kết hợp đố vị trí bằng “next to” và “in front of”.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy nói chuyện với bé lớp 3 về thú cưng theo Unit 16 (dog, cat, goldfish, parrot, rabbit + next to, in front of, behind, under). Hỏi bé có thích nuôi thú cưng nào không và chơi đố vị trí mèo/chó."
@@ -4186,7 +4186,7 @@
             "sentence": "I like ships."
           }
         ],
-        "tip": "Phân biệt rõ nguyên âm đôi /aɪ/ trong `kite` (chữ i-e) và nguyên âm ngắn /ɪ/ trong `ship`; nhớ thêm `-s` sau `I like...` (VD: `I like trucks`)."
+        "tip": "Phân biệt rõ nguyên âm đôi /aɪ/ trong “kite” (chữ i-e) và nguyên âm ngắn /ɪ/ trong “ship”; nhớ thêm “-s” sau “I like...” (VD: “I like trucks”)."
       },
       "chant": {
         "title": "Chant: Do you like toys? (Trang 50)",
@@ -4302,7 +4302,7 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Nghe Flashcards phân biệt âm `kite` và `ship` cùng từ mới `truck`, `playroom`.",
+          "Phút 1–3: Nghe Flashcards phân biệt âm “kite” và “ship” cùng từ mới “truck”, “playroom”.",
           "Phút 4–7: Hỏi con 'What toys do you like?' và đếm xem con có bao nhiêu món đồ chơi đó bằng 'How many ... do you have?'.",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
@@ -4441,7 +4441,7 @@
             "sentence": "She's drawing a picture."
           }
         ],
-        "tip": "Nhắc bé khi miêu tả việc ĐANG làm phải có đủ cả `am/is/are` và đuôi `-ing` (VD: `I'm reading`, không nói thiếu thành `I reading`)."
+        "tip": "Nhắc bé khi miêu tả việc ĐANG làm phải có đủ cả “am/is/are” và đuôi “-ing” (VD: “I'm reading”, không nói thiếu thành “I reading”)."
       },
       "chant": {
         "title": "Chant: What are you doing? (Trang 56)",
@@ -4703,7 +4703,7 @@
             "sentence": "I often skate in the park."
           }
         ],
-        "tip": "Lưu ý quy tắc chính tả trong SGK trang 58: `cycle + ing = cycling` (bỏ e), `skip + ing = skipping` (gấp đôi chữ p)."
+        "tip": "Lưu ý quy tắc chính tả trong SGK trang 58: “cycle + ing = cycling” (bỏ e), “skip + ing = skipping” (gấp đôi chữ p)."
       },
       "chant": {
         "title": "Song: The weather song (Trang 61)",
@@ -4951,7 +4951,7 @@
             "sentence": "Sa Pa is in north Viet Nam."
           }
         ],
-        "tip": "Nhắc bé đọc đúng âm cuối /θ/ (đặt nhẹ lưỡi giữa răng) của cả `north` và `south`, và nhớ cụm `far from` luôn đi với giới từ `from`."
+        "tip": "Nhắc bé đọc đúng âm cuối /θ/ (đặt nhẹ lưỡi giữa răng) của cả “north” và “south”, và nhớ cụm “far from” luôn đi với giới từ “from”."
       },
       "chant": {
         "title": "Chant: Where's Ba Vi? (Trang 68)",
@@ -5066,8 +5066,8 @@
       ],
       "parentGuide": {
         "steps": [
-          "Phút 1–3: Mở bản đồ Việt Nam (trên web hoặc điện thoại) chỉ cho con 3 miền `north`, `central`, `south`.",
-          "Phút 4–7: Hỏi con vị trí quê mình (Vĩnh Long / Cần Thơ / TP.HCM) nằm ở miền nào (`south Viet Nam`), có gần TP.HCM hay xa Hà Nội không (`far from Ha Noi`).",
+          "Phút 1–3: Mở bản đồ Việt Nam (trên web hoặc điện thoại) chỉ cho con 3 miền “north”, “central”, “south”.",
+          "Phút 4–7: Hỏi con vị trí quê mình (Vĩnh Long / Cần Thơ / TP.HCM) nằm ở miền nào (“south Viet Nam”), có gần TP.HCM hay xa Hà Nội không (“far from Ha Noi”).",
           "Phút 8–10: Làm 5 câu Mini-Quiz."
         ],
         "aiPrompt": "Hãy chơi trò 'Du lịch Việt Nam' với bé lớp 3 theo Unit 20 (Ha Noi, Sa Pa, Ha Long Bay, Hue, Da Nang, Ho Chi Minh City, Can Tho + north/central/south Viet Nam, near/far from). Đố bé đoán từng địa danh ở miền nào."
@@ -5091,7 +5091,7 @@
       ],
       "textbookInfo": "Tập 1, Trang 36–39",
       "story": "Cat and Mouse 1 (Chit the Mouse, Miu the Cat, Mimi, Maurice & Doris)",
-      "focus": "Tổng hợp giao tiếp chào hỏi, giới thiệu bản thân/bạn bè, đánh vần tên, hỏi tuổi (1–10) và xác nhận số ít/số nhiều (`Is that...?` / `Are they...?`).",
+      "focus": "Tổng hợp giao tiếp chào hỏi, giới thiệu bản thân/bạn bè, đánh vần tên, hỏi tuổi (1–10) và xác nhận số ít/số nhiều (“Is that...?” / “Are they...?”).",
       "checklist": [
         {
           "label": "Chào và hỏi thăm sức khỏe",
@@ -5143,7 +5143,7 @@
       ],
       "textbookInfo": "Tập 1, Trang 70–73",
       "story": "Cat and Mouse 2 (Thăm nhà Maurice và chơi trốn tìm hide-and-seek)",
-      "focus": "Tổng hợp mệnh lệnh lớp học & xin phép (`May I...?`), cơ sở vật chất trường học, đồ dùng học tập số ít/số nhiều, màu sắc và trò chơi giờ ra chơi.",
+      "focus": "Tổng hợp mệnh lệnh lớp học & xin phép (“May I...?”), cơ sở vật chất trường học, đồ dùng học tập số ít/số nhiều, màu sắc và trò chơi giờ ra chơi.",
       "checklist": [
         {
           "label": "Mệnh lệnh & xin phép",
@@ -5196,7 +5196,7 @@
       ],
       "textbookInfo": "Tập 2, Trang 36–39",
       "story": "Cat and Mouse 3 (Gia đình nhà Chuột Chit có 8 phòng)",
-      "focus": "Tổng hợp chủ đề Gia đình (thành viên & tuổi), Ngôi nhà & các phòng, Vị trí đồ vật (`on/under/near/behind`), Đếm số lượng (`How many... are there?`) và Đồ chơi (`Do/Does... have...?`).",
+      "focus": "Tổng hợp chủ đề Gia đình (thành viên & tuổi), Ngôi nhà & các phòng, Vị trí đồ vật (“on/under/near/behind”), Đếm số lượng (“How many... are there?”) và Đồ chơi (“Do/Does... have...?”).",
       "checklist": [
         {
           "label": "Gia đình",
@@ -5250,7 +5250,7 @@
       ],
       "textbookInfo": "Tập 2, Trang 70–73",
       "story": "Cat and Mouse 4 (Đi công viên trượt pa-tanh ngày nắng)",
-      "focus": "Tổng hợp chủ đề Thú cưng, Sở thích & số lượng đồ chơi/thú cưng, Thì hiện tại tiếp diễn (`What are you/is he/are they doing?`), Thời tiết và Địa danh 3 miền Việt Nam.",
+      "focus": "Tổng hợp chủ đề Thú cưng, Sở thích & số lượng đồ chơi/thú cưng, Thì hiện tại tiếp diễn (“What are you/is he/are they doing?”), Thời tiết và Địa danh 3 miền Việt Nam.",
       "checklist": [
         {
           "label": "Thú cưng & đồ chơi",
