@@ -1,0 +1,5291 @@
+{
+  "meta": {
+    "title": "Kho Học Liệu Số Tiếng Anh Lớp 3",
+    "textbook": "Tiếng Anh 3 - Sách Học Sinh (Tập 1 & Tập 2, NXB Giáo dục Việt Nam & Macmillan)",
+    "productionUrl": "https://thu-tanhanhc.github.io/tienganh3/phuhuynh",
+    "totalUnits": 20,
+    "totalReviews": 4
+  },
+  "units": [
+    {
+      "id": 1,
+      "slug": "unit-1",
+      "route": "/unit-1",
+      "book": 1,
+      "theme": "Me and My Friends",
+      "pages": "6–11",
+      "titleEn": "Hello",
+      "titleVi": "Xin chào",
+      "emoji": "👋",
+      "color": "sky",
+      "objectives": [
+        "Chào hỏi và tự giới thiệu tên của mình.",
+        "Hỏi thăm sức khỏe và đáp lại lời chào lịch sự.",
+        "Phân biệt lời chào tạm biệt với thầy cô (goodbye) và bạn bè (bye)."
+      ],
+      "vocabulary": [
+        {
+          "word": "hello",
+          "ttsWord": "hello",
+          "ipa": "/həˈləʊ/",
+          "meaning": "xin chào (thân mật)",
+          "example": "Hello. I'm Mai."
+        },
+        {
+          "word": "hi",
+          "ttsWord": "hi",
+          "ipa": "/haɪ/",
+          "meaning": "chào (thân mật hơn hello)",
+          "example": "Hi, Mai. I'm Nam."
+        },
+        {
+          "word": "I'm",
+          "ttsWord": "I'm",
+          "ipa": "/aɪm/",
+          "meaning": "mình là / tôi là (= I am)",
+          "example": "I'm Miss Hien."
+        },
+        {
+          "word": "Nice to meet you.",
+          "ttsWord": "Nice to meet you.",
+          "ipa": "/naɪs tə miːt juː/",
+          "meaning": "Rất vui được gặp bạn/cô.",
+          "example": "Hello, Miss Hien. Nice to meet you."
+        },
+        {
+          "word": "how",
+          "ttsWord": "how",
+          "ipa": "/haʊ/",
+          "meaning": "như thế nào",
+          "example": "How are you?"
+        },
+        {
+          "word": "fine",
+          "ttsWord": "fine",
+          "ipa": "/faɪn/",
+          "meaning": "khỏe, tốt",
+          "example": "I'm fine, thanks."
+        },
+        {
+          "word": "thanks",
+          "ttsWord": "thanks",
+          "ipa": "/θæŋks/",
+          "meaning": "cảm ơn (thân mật)",
+          "example": "Fine, thanks. And you?"
+        },
+        {
+          "word": "thank you",
+          "ttsWord": "thank you",
+          "ipa": "/ˈθæŋk juː/",
+          "meaning": "cảm ơn (lịch sự hơn)",
+          "example": "Fine, thank you."
+        },
+        {
+          "word": "bye",
+          "ttsWord": "bye",
+          "ipa": "/baɪ/",
+          "meaning": "tạm biệt (dùng với bạn bè)",
+          "example": "Bye, Nam."
+        },
+        {
+          "word": "goodbye",
+          "ttsWord": "goodbye",
+          "ipa": "/ˌɡʊdˈbaɪ/",
+          "meaning": "chào tạm biệt (dùng với thầy cô)",
+          "example": "Goodbye, Miss Hien."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Hello / Hi. I'm + [tên].",
+          "meaning": "Xin chào. Mình là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Hello. I'm Mai."
+            },
+            {
+              "speaker": "B",
+              "text": "Hi, Mai. I'm Nam."
+            }
+          ]
+        },
+        {
+          "pattern": "Nice to meet you.",
+          "meaning": "Rất vui được gặp bạn/cô.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Hello. I'm Miss Hien."
+            },
+            {
+              "speaker": "B",
+              "text": "Hello, Miss Hien. Nice to meet you."
+            }
+          ]
+        },
+        {
+          "pattern": "How are you? — I'm fine, thanks/thank you. And you?",
+          "meaning": "Bạn có khỏe không? — Mình khỏe, cảm ơn. Còn bạn?",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How are you, Nam?"
+            },
+            {
+              "speaker": "B",
+              "text": "I'm fine, thanks. And you?"
+            },
+            {
+              "speaker": "A",
+              "text": "Fine, thank you."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "b",
+            "word": "bye",
+            "ipa": "/baɪ/",
+            "sentence": "Bye, Nam."
+          },
+          {
+            "sound": "h",
+            "word": "hello",
+            "ipa": "/həˈləʊ/",
+            "sentence": "Hello, Nam."
+          }
+        ],
+        "tip": "Nhắc bé bật rõ âm /s/ ở cuối từ `thanks` và âm /s/ ở cuối từ `nice` (không đọc thành 'thanh' hay 'nai')."
+      },
+      "chant": {
+        "title": "Chant: Hello (Trang 10)",
+        "lines": [
+          "Hello, I'm Mai. Hello, I'm Mai.",
+          "Hi, Mai. Hi, Mai.",
+          "I'm Nam. I'm Nam.",
+          "Nice to meet you. Nice to meet you.",
+          "Hello. How are you?",
+          "Fine, thank you. And you?",
+          "Fine, thank you."
+        ],
+        "ttsText": "Hello, I'm Mai. Hello, I'm Mai.\nHi, Mai. Hi, Mai.\nI'm Nam. I'm Nam.\nNice to meet you. Nice to meet you.\nHello. How are you?\nFine, thank you. And you?\nFine, thank you."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Khi gặp cô giáo lần đầu, bé nói câu nào cho lịch sự?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bye, Miss Hien."
+            },
+            {
+              "key": "B",
+              "text": "Hello, Miss Hien. Nice to meet you."
+            },
+            {
+              "key": "C",
+              "text": "I'm fine, thanks."
+            }
+          ],
+          "answer": "B",
+          "explanation": "'Nice to meet you' dùng để chào lịch sự khi mới gặp."
+        },
+        {
+          "id": 2,
+          "question": "Chọn đáp án đúng cho câu hỏi: 'How are you?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "I'm Nam."
+            },
+            {
+              "key": "B",
+              "text": "Bye, Mai."
+            },
+            {
+              "key": "C",
+              "text": "I'm fine, thank you."
+            }
+          ],
+          "answer": "C",
+          "explanation": "'How are you?' là hỏi thăm sức khỏe -> trả lời 'I'm fine, thank you.'"
+        },
+        {
+          "id": 3,
+          "question": "Từ viết tắt 'I'm' bằng với cụm từ nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "I am"
+            },
+            {
+              "key": "B",
+              "text": "I is"
+            },
+            {
+              "key": "C",
+              "text": "I are"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Trong SGK trang 6: I'm = I am."
+        },
+        {
+          "id": 4,
+          "question": "Chào tạm biệt cô giáo khi tan học, bé nên nói:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Goodbye, Miss Hien."
+            },
+            {
+              "key": "B",
+              "text": "How are you?"
+            },
+            {
+              "key": "C",
+              "text": "Hi, Miss Hien."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Dùng 'Goodbye' với thầy cô và 'Bye' với bạn bè."
+        },
+        {
+          "id": 5,
+          "question": "Điền từ còn thiếu: '______, Nam. How are you?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fine"
+            },
+            {
+              "key": "B",
+              "text": "Hi"
+            },
+            {
+              "key": "C",
+              "text": "Thanks"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Lời chào đầu câu trước khi hỏi thăm sức khỏe là 'Hi' hoặc 'Hello'."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3 (Nghe & bấm thẻ): Mở mục Từ vựng, cho con bấm loa nghe và đọc theo 2 lần mỗi từ, chú ý âm cuối của `thanks`, `nice`.",
+          "Phút 4–7 (Đóng vai 2 câu): Ba/mẹ đóng vai cô giáo hoặc bạn Nam nói câu `Hello. I'm...` / `How are you?` (có thể bấm nút loa mẫu trên web để phát thay giọng ba mẹ) rồi cho con đáp lại.",
+          "Phút 8–10 (Chơi Mini-Quiz): Cho con tự bấm trả lời 5 câu hỏi nhanh và khen ngợi khi đạt từ 4/5 sao."
+        ],
+        "aiPrompt": "Bạn là một người bạn lớp 3 thân thiện tên Nam. Hãy đóng vai trò chuyện bằng tiếng Anh cực kỳ đơn giản với bé 8 tuổi theo Unit 1 (chào hỏi: Hello/Hi, I'm..., Nice to meet you, How are you?, Fine thank you, Bye). Nói chậm từng câu ngắn, khen ngợi bé sau mỗi lượt và chỉ dùng từ vựng lớp 3."
+      }
+    },
+    {
+      "id": 2,
+      "slug": "unit-2",
+      "route": "/unit-2",
+      "book": 1,
+      "theme": "Me and My Friends",
+      "pages": "12–17",
+      "titleEn": "What's your name?",
+      "titleVi": "Tên bạn là gì?",
+      "emoji": "🏷️",
+      "color": "indigo",
+      "objectives": [
+        "Hỏi và trả lời về tên của mình và bạn bè.",
+        "Hỏi và trả lời cách đánh vần tên bằng bảng chữ cái tiếng Anh (A–Z)."
+      ],
+      "vocabulary": [
+        {
+          "word": "what's",
+          "ttsWord": "what's",
+          "ipa": "/wɒts/",
+          "meaning": "là gì (= what is)",
+          "example": "What's your name?"
+        },
+        {
+          "word": "your",
+          "ttsWord": "your",
+          "ipa": "/jɔː(r)/",
+          "meaning": "của bạn",
+          "example": "What's your name?"
+        },
+        {
+          "word": "name",
+          "ttsWord": "name",
+          "ipa": "/neɪm/",
+          "meaning": "tên",
+          "example": "My name's Linda."
+        },
+        {
+          "word": "my",
+          "ttsWord": "my",
+          "ipa": "/maɪ/",
+          "meaning": "của tôi, của mình",
+          "example": "My name's Peter."
+        },
+        {
+          "word": "you",
+          "ttsWord": "you",
+          "ipa": "/juː/",
+          "meaning": "bạn",
+          "example": "How do you spell your name?"
+        },
+        {
+          "word": "spell",
+          "ttsWord": "spell",
+          "ipa": "/spel/",
+          "meaning": "đánh vần",
+          "example": "How do you spell your name?"
+        },
+        {
+          "word": "A – Z",
+          "ttsWord": "A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.",
+          "ipa": "/eɪ tuː zed/",
+          "meaning": "bảng chữ cái tiếng Anh",
+          "example": "L-I-N-D-A."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "What's your name? — My name's + [tên].",
+          "meaning": "Tên bạn là gì? — Tên mình là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What's your name?"
+            },
+            {
+              "speaker": "B",
+              "text": "My name's Peter."
+            }
+          ]
+        },
+        {
+          "pattern": "How do you spell your name? — [Đánh vần từng chữ cái].",
+          "meaning": "Bạn đánh vần tên mình như thế nào?",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How do you spell your name?"
+            },
+            {
+              "speaker": "B",
+              "text": "L-I-N-D-A."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "m",
+            "word": "Mai",
+            "ipa": "/maɪ/",
+            "sentence": "My name's Mai."
+          },
+          {
+            "sound": "p",
+            "word": "Peter",
+            "ipa": "/ˈpiːtə(r)/",
+            "sentence": "Hello, Peter."
+          }
+        ],
+        "tip": "Phân biệt âm /p/ bật hơi ở `Peter` và luyện đọc rõ các chữ cái dễ nhầm khi đánh vần như G (/dʒiː/) – J (/dʒeɪ/), E (/iː/) – I (/aɪ/)."
+      },
+      "chant": {
+        "title": "Song: The alphabet song (Trang 13)",
+        "lines": [
+          "A B C D E F G",
+          "H I J K L M N O P",
+          "Q R S T U V",
+          "W X Y Z.",
+          "Now I know my ABCs.",
+          "Next time will you sing with me?"
+        ],
+        "ttsText": "A B C D E F G\nH I J K L M N O P\nQ R S T U V\nW X Y Z.\nNow I know my ABCs.\nNext time will you sing with me?"
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Muốn hỏi tên một bạn mới, bé dùng câu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How are you?"
+            },
+            {
+              "key": "B",
+              "text": "What's your name?"
+            },
+            {
+              "key": "C",
+              "text": "How do you spell your name?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'What's your name?' nghĩa là 'Tên bạn là gì?'."
+        },
+        {
+          "id": 2,
+          "question": "Trả lời câu hỏi 'How do you spell your name?' của bạn Nam:",
+          "options": [
+            {
+              "key": "A",
+              "text": "My name's Nam."
+            },
+            {
+              "key": "B",
+              "text": "N-A-M."
+            },
+            {
+              "key": "C",
+              "text": "I'm fine, thanks."
+            }
+          ],
+          "answer": "B",
+          "explanation": "'spell' là đánh vần từng chữ cái tên của mình."
+        },
+        {
+          "id": 3,
+          "question": "Cụm từ 'My name's' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "My name are"
+            },
+            {
+              "key": "B",
+              "text": "My name am"
+            },
+            {
+              "key": "C",
+              "text": "My name is"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Trong SGK trang 12: My name's = My name is."
+        },
+        {
+          "id": 4,
+          "question": "Điền từ còn thiếu: '______ do you spell your name?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "What"
+            },
+            {
+              "key": "B",
+              "text": "How"
+            },
+            {
+              "key": "C",
+              "text": "Fine"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Cấu trúc chuẩn: 'How do you spell your name?'"
+        },
+        {
+          "id": 5,
+          "question": "Từ nào bắt đầu bằng âm /p/?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mai"
+            },
+            {
+              "key": "B",
+              "text": "Nam"
+            },
+            {
+              "key": "C",
+              "text": "Peter"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Phonics Unit 2: p - Peter."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con hát theo bài 'The alphabet song' 1 lượt để nhớ mặt chữ cái tiếng Anh.",
+          "Phút 4–7: Viết tên của con và tên ba/mẹ (không dấu) lên giấy, bấm câu mẫu 'How do you spell your name?' rồi để con tự đánh vần từng chữ cái.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz trên web."
+        ],
+        "aiPrompt": "Hãy đóng vai bạn Linda lớp 3 nói chuyện với bé 8 tuổi để luyện Unit 2. Hỏi bé 'What's your name?' và 'How do you spell your name?'. Sau đó đánh vần thử 3 tên ngắn (NAM, MAI, HOA) để bé đoán tên. Giữ câu thật ngắn và vui vẻ."
+      }
+    },
+    {
+      "id": 3,
+      "slug": "unit-3",
+      "route": "/unit-3",
+      "book": 1,
+      "theme": "Me and My Friends",
+      "pages": "18–23",
+      "titleEn": "This is Tony",
+      "titleVi": "Đây là Tony",
+      "emoji": "🤝",
+      "color": "violet",
+      "objectives": [
+        "Giới thiệu một người bạn ở gần (This is...).",
+        "Hỏi và xác nhận một người ở gần/xa (Is this/that...?) và trả lời Yes/No."
+      ],
+      "vocabulary": [
+        {
+          "word": "this",
+          "ttsWord": "this",
+          "ipa": "/ðɪs/",
+          "meaning": "đây, này (ở gần)",
+          "example": "This is Tony."
+        },
+        {
+          "word": "that",
+          "ttsWord": "that",
+          "ipa": "/ðæt/",
+          "meaning": "kia, đó (ở xa)",
+          "example": "Is that Tony?"
+        },
+        {
+          "word": "yes",
+          "ttsWord": "yes",
+          "ipa": "/jes/",
+          "meaning": "đúng vậy, vâng",
+          "example": "Yes, it is."
+        },
+        {
+          "word": "no",
+          "ttsWord": "no",
+          "ipa": "/nəʊ/",
+          "meaning": "không, không phải",
+          "example": "No, it isn't."
+        },
+        {
+          "word": "it",
+          "ttsWord": "it",
+          "ipa": "/ɪt/",
+          "meaning": "nó",
+          "example": "It's Phong."
+        },
+        {
+          "word": "it's",
+          "ttsWord": "it's",
+          "ipa": "/ɪts/",
+          "meaning": "nó là (= it is)",
+          "example": "It's Mai."
+        },
+        {
+          "word": "isn't",
+          "ttsWord": "isn't",
+          "ipa": "/ˈɪznt/",
+          "meaning": "không phải (= is not)",
+          "example": "No, it isn't."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "This is + [tên].",
+          "meaning": "Đây là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "This is Linda."
+            },
+            {
+              "speaker": "B",
+              "text": "Hi, Linda. Nice to meet you."
+            }
+          ]
+        },
+        {
+          "pattern": "Is that + [tên]? — Yes, it is. / No, it isn't. It's + [tên].",
+          "meaning": "Kia có phải là... không? — Đúng rồi / Không phải, đó là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Is that Quan?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, it isn't. It's Phong."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "t",
+            "word": "Tony",
+            "ipa": "/ˈtəʊni/",
+            "sentence": "Is that Tony?"
+          },
+          {
+            "sound": "y",
+            "word": "yes",
+            "ipa": "/jes/",
+            "sentence": "Yes, it is."
+          }
+        ],
+        "tip": "Chú ý âm cuối /s/ trong `this`, `yes`, `it's` và âm /t/ ở cuối `that`, `isn't`."
+      },
+      "chant": {
+        "title": "Chant: Is that Nam? (Trang 22)",
+        "lines": [
+          "Is that Nam? — Yes, it is. Yes, it is.",
+          "Is that Hoa? — No, it isn't. It's Mai!",
+          "Is that Linda? — Yes, it is. Yes, it is.",
+          "Is that Peter? — No, it isn't. It's Tony!"
+        ],
+        "ttsText": "Is that Nam?. Yes, it is. Yes, it is.\nIs that Hoa?. No, it isn't. It's Mai!\nIs that Linda?. Yes, it is. Yes, it is.\nIs that Peter?. No, it isn't. It's Tony!"
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Để giới thiệu bạn Tony đứng ngay cạnh mình, bé nói:",
+          "options": [
+            {
+              "key": "A",
+              "text": "This is Tony."
+            },
+            {
+              "key": "B",
+              "text": "Is that Tony?"
+            },
+            {
+              "key": "C",
+              "text": "No, it isn't."
+            }
+          ],
+          "answer": "A",
+          "explanation": "'This is + tên' dùng để giới thiệu người ở gần."
+        },
+        {
+          "id": 2,
+          "question": "Chọn câu trả lời đúng: 'Is that Quan?' (Đúng là Quân)",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, it isn't."
+            },
+            {
+              "key": "B",
+              "text": "Yes, it is."
+            },
+            {
+              "key": "C",
+              "text": "Yes, I am."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Câu hỏi bắt đầu bằng 'Is that...?' trả lời 'Yes, it is.' hoặc 'No, it isn't.'"
+        },
+        {
+          "id": 3,
+          "question": "Từ 'isn't' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "it is"
+            },
+            {
+              "key": "B",
+              "text": "is not"
+            },
+            {
+              "key": "C",
+              "text": "am not"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK trang 20: isn't = is not."
+        },
+        {
+          "id": 4,
+          "question": "Hoàn thành câu: 'Is that Mai? — No, it isn't. ______ Hoa.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's"
+            },
+            {
+              "key": "B",
+              "text": "I'm"
+            },
+            {
+              "key": "C",
+              "text": "What's"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Giới thiệu lại người đúng ở xa dùng 'It's + tên.'"
+        },
+        {
+          "id": 5,
+          "question": "Khi muốn hỏi về một bạn đứng ở đằng xa, bé dùng từ nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "this"
+            },
+            {
+              "key": "B",
+              "text": "that"
+            },
+            {
+              "key": "C",
+              "text": "fine"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'that' dùng để chỉ người/vật ở xa."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con nghe Flashcards, nhấn mạnh sự khác nhau giữa `this` (chỉ gần) và `that` (chỉ xa).",
+          "Phút 4–7: Mở ảnh chụp lớp hoặc ảnh gia đình, chỉ vào từng người và cố tình đoán sai vài lần (VD: 'Is that Tony?') để con nói 'No, it isn't. It's...'.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò đoán nhân vật Tiếng Anh 3 (Nam, Mai, Tony, Linda, Peter, Phong) với bé 8 tuổi để luyện Unit 3. Cho bé tập mẫu câu 'This is...', 'Is that...?', 'Yes, it is' và 'No, it isn't. It's...'. Nói thật ngắn gọn và vui."
+      }
+    },
+    {
+      "id": 4,
+      "slug": "unit-4",
+      "route": "/unit-4",
+      "book": 1,
+      "theme": "Me and My Friends",
+      "pages": "24–29",
+      "titleEn": "How old are you?",
+      "titleVi": "Bạn bao nhiêu tuổi?",
+      "emoji": "🎂",
+      "color": "pink",
+      "objectives": [
+        "Hỏi và trả lời xem một người ở xa là ai (Who's that?).",
+        "Đếm thành thạo số từ 1 đến 10 và hỏi đáp tuổi (How old are you?)."
+      ],
+      "vocabulary": [
+        {
+          "word": "who",
+          "ttsWord": "who",
+          "ipa": "/huː/",
+          "meaning": "ai",
+          "example": "Who's that?"
+        },
+        {
+          "word": "who's",
+          "ttsWord": "who's",
+          "ipa": "/huːz/",
+          "meaning": "ai là (= who is)",
+          "example": "Who's that? — It's Mr Loc."
+        },
+        {
+          "word": "how old",
+          "ttsWord": "how old",
+          "ipa": "/haʊ əʊld/",
+          "meaning": "bao nhiêu tuổi",
+          "example": "How old are you?"
+        },
+        {
+          "word": "year / years old",
+          "ttsWord": "year, years old",
+          "ipa": "/jɪəz əʊld/",
+          "meaning": "tuổi",
+          "example": "I'm eight years old."
+        },
+        {
+          "word": "too",
+          "ttsWord": "too",
+          "ipa": "/tuː/",
+          "meaning": "cũng vậy",
+          "example": "I'm eight years old, too."
+        },
+        {
+          "word": "one, two, three, four, five",
+          "ttsWord": "one, two, three, four, five",
+          "ipa": "/wʌn ... faɪv/",
+          "meaning": "số 1, 2, 3, 4, 5",
+          "example": "I'm five years old."
+        },
+        {
+          "word": "six, seven, eight, nine, ten",
+          "ttsWord": "six, seven, eight, nine, ten",
+          "ipa": "/sɪks ... ten/",
+          "meaning": "số 6, 7, 8, 9, 10",
+          "example": "I'm six years old."
+        },
+        {
+          "word": "Mr",
+          "ttsWord": "Mr",
+          "ipa": "/ˈmɪstə(r)/",
+          "meaning": "Thầy, Ông",
+          "example": "It's Mr Loc."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Who's that? — It's + [tên].",
+          "meaning": "Kia là ai vậy? — Đó là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Who's that?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's Miss Hien."
+            }
+          ]
+        },
+        {
+          "pattern": "How old are you? — I'm + [tuổi] + years old.",
+          "meaning": "Bạn bao nhiêu tuổi? — Mình ... tuổi.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How old are you, Mai?"
+            },
+            {
+              "speaker": "B",
+              "text": "I'm eight years old."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "f",
+            "word": "five",
+            "ipa": "/faɪv/",
+            "sentence": "I'm five years old."
+          },
+          {
+            "sound": "s",
+            "word": "six",
+            "ipa": "/sɪks/",
+            "sentence": "I'm six years old."
+          }
+        ],
+        "tip": "Rèn bé đọc rõ âm cuối /v/ của `five` (không đọc 'phai') và âm /ks/ ở cuối `six` (không đọc 'sích')."
+      },
+      "chant": {
+        "title": "Song: Let's count from one to ten (Trang 27)",
+        "lines": [
+          "One, two, three, four, five, jump.",
+          "Six, seven, eight, nine, ten, jump.",
+          "(Lặp lại 2 lần theo nhịp vui nhộn)"
+        ],
+        "ttsText": "One, two, three, four, five, jump.\nSix, seven, eight, nine, ten, jump."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Muốn hỏi 'Kia là ai?', bé dùng câu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "What's your name?"
+            },
+            {
+              "key": "B",
+              "text": "Who's that?"
+            },
+            {
+              "key": "C",
+              "text": "How are you?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'Who' nghĩa là 'ai' -> 'Who's that?' là 'Kia là ai?'."
+        },
+        {
+          "id": 2,
+          "question": "Bé 8 tuổi sẽ trả lời câu 'How old are you?' như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "I'm eight years old."
+            },
+            {
+              "key": "B",
+              "text": "I'm fine, thanks."
+            },
+            {
+              "key": "C",
+              "text": "It's eight."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Số 8 là 'eight' -> 'I'm eight years old.'"
+        },
+        {
+          "id": 3,
+          "question": "Số 6 và số 9 trong tiếng Anh viết là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "five – ten"
+            },
+            {
+              "key": "B",
+              "text": "six – nine"
+            },
+            {
+              "key": "C",
+              "text": "seven – eight"
+            }
+          ],
+          "answer": "B",
+          "explanation": "six = 6, nine = 9."
+        },
+        {
+          "id": 4,
+          "question": "Điền từ vào chỗ trống: '______ old are you, Phong?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Who"
+            },
+            {
+              "key": "B",
+              "text": "What"
+            },
+            {
+              "key": "C",
+              "text": "How"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Mẫu câu hỏi tuổi: 'How old are you?'."
+        },
+        {
+          "id": 5,
+          "question": "Từ 'Who's' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Who is"
+            },
+            {
+              "key": "B",
+              "text": "What is"
+            },
+            {
+              "key": "C",
+              "text": "Who are"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Trong SGK trang 24: Who's = Who is."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con giơ ngón tay đếm ngược xuôi từ `one` đến `ten`, đặc biệt nghe kỹ `five` và `six`.",
+          "Phút 4–7: Ba mẹ giơ bất kỳ số ngón tay nào từ 1–10 rồi hỏi 'How old are you?' để con trả lời nhanh 'I'm ... years old'.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy giúp bé lớp 3 luyện Unit 4 (số đếm 1–10 và hỏi tuổi). Hỏi bé 'How old are you?' và đố bé đọc số tuổi bằng tiếng Anh từ 1 đến 10 theo dạng trò chơi vui nhộn."
+      }
+    },
+    {
+      "id": 5,
+      "slug": "unit-5",
+      "route": "/unit-5",
+      "book": 1,
+      "theme": "Me and My Friends",
+      "pages": "30–35",
+      "titleEn": "Are they your friends?",
+      "titleVi": "Họ có phải là bạn của bạn không?",
+      "emoji": "👫",
+      "color": "rose",
+      "objectives": [
+        "Giới thiệu bạn của mình (This is my friend...).",
+        "Hỏi và trả lời về nhiều người bạn (số nhiều: they / are / aren't)."
+      ],
+      "vocabulary": [
+        {
+          "word": "friend",
+          "ttsWord": "friend",
+          "ipa": "/frend/",
+          "meaning": "người bạn (số ít)",
+          "example": "This is my friend Mary."
+        },
+        {
+          "word": "friends",
+          "ttsWord": "friends",
+          "ipa": "/frendz/",
+          "meaning": "những người bạn (số nhiều)",
+          "example": "Are they your friends?"
+        },
+        {
+          "word": "they",
+          "ttsWord": "they",
+          "ipa": "/ðeɪ/",
+          "meaning": "họ, các bạn ấy",
+          "example": "Yes, they are."
+        },
+        {
+          "word": "they're",
+          "ttsWord": "they're",
+          "ipa": "/ðeə(r)/",
+          "meaning": "họ là (= they are)",
+          "example": "They're Nam and Mai."
+        },
+        {
+          "word": "are",
+          "ttsWord": "are",
+          "ipa": "/ɑː(r)/",
+          "meaning": "là (dùng cho số nhiều)",
+          "example": "Are they your friends?"
+        },
+        {
+          "word": "aren't",
+          "ttsWord": "aren't",
+          "ipa": "/ɑːnt/",
+          "meaning": "không phải (= are not)",
+          "example": "No, they aren't."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "This is my friend + [tên].",
+          "meaning": "Đây là bạn của mình tên là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Mai, this is my friend Mary."
+            },
+            {
+              "speaker": "B",
+              "text": "Hello, Mary. Nice to meet you."
+            }
+          ]
+        },
+        {
+          "pattern": "Are they your friends? — Yes, they are. / No, they aren't.",
+          "meaning": "Họ có phải bạn của bạn không? — Đúng rồi / Không phải.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Are they your friends?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, they are."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "a",
+            "word": "that",
+            "ipa": "/ðæt/",
+            "sentence": "Who is that?"
+          },
+          {
+            "sound": "e",
+            "word": "yes",
+            "ipa": "/jes/",
+            "sentence": "Yes, it is."
+          }
+        ],
+        "tip": "Phân biệt rõ `friend` (1 bạn, không có s) và `friends` (từ 2 bạn trở lên, phải có âm /z/ cuối từ)."
+      },
+      "chant": {
+        "title": "Chant: Who's that? (Trang 34)",
+        "lines": [
+          "Who's that? — It's Linda.",
+          "Is she your friend? — Yes, she is.",
+          "Who are they? — They're Nam and Mai.",
+          "Are they your friends? — Yes, they are."
+        ],
+        "ttsText": "Who's that?. It's Linda.\nIs she your friend?. Yes, she is.\nWho are they?. They're Nam and Mai.\nAre they your friends?. Yes, they are."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Chọn từ đúng: 'Mai, this is my ______ Mary.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "friend"
+            },
+            {
+              "key": "B",
+              "text": "friends"
+            },
+            {
+              "key": "C",
+              "text": "they"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Mary là 1 người (số ít) nên dùng 'friend'."
+        },
+        {
+          "id": 2,
+          "question": "Trả lời câu hỏi 'Are they your friends?' (Không phải)",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, it isn't."
+            },
+            {
+              "key": "B",
+              "text": "No, they aren't."
+            },
+            {
+              "key": "C",
+              "text": "Yes, they are."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Câu hỏi với 'Are they...?' -> phủ định là 'No, they aren't.'"
+        },
+        {
+          "id": 3,
+          "question": "Từ 'They're' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "They is"
+            },
+            {
+              "key": "B",
+              "text": "They am"
+            },
+            {
+              "key": "C",
+              "text": "They are"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Trong SGK trang 32: They're = They are."
+        },
+        {
+          "id": 4,
+          "question": "Chọn câu đúng cho 2 bạn Peter và Linda:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are Peter your friends?"
+            },
+            {
+              "key": "B",
+              "text": "Are Peter and Linda your friends?"
+            },
+            {
+              "key": "C",
+              "text": "Is Peter and Linda your friends?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "2 người là số nhiều nên dùng 'Are Peter and Linda...'."
+        },
+        {
+          "id": 5,
+          "question": "Hoàn thành câu: 'No, they ______ my friends.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "are"
+            },
+            {
+              "key": "B",
+              "text": "aren't"
+            },
+            {
+              "key": "C",
+              "text": "isn't"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Có 'No' đứng đầu nên dùng dạng phủ định 'aren't'."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con nghe Flashcards, giải thích ngắn: 1 bạn dùng `friend`, từ 2 bạn trở lên dùng `they` và `friends`.",
+          "Phút 4–7: Cho con kể tên 2 người bạn thân nhất ở lớp bằng mẫu câu `... and ... are my friends.`",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy luyện Unit 5 với bé lớp 3. Hỏi bé về 2 người bạn thân bằng mẫu câu 'Who are they?' và 'Are they your friends?'. Khen bé khi bé nói đúng số nhiều 'friends' và 'Yes, they are / No, they aren't'."
+      }
+    },
+    {
+      "id": 6,
+      "slug": "unit-6",
+      "route": "/unit-6",
+      "book": 1,
+      "theme": "Me and My School",
+      "pages": "40–45",
+      "titleEn": "Stand up!",
+      "titleVi": "Đứng lên!",
+      "emoji": "🏫",
+      "color": "amber",
+      "objectives": [
+        "Nghe hiểu và thực hiện các mệnh lệnh quen thuộc trong lớp học.",
+        "Biết cách xin phép thầy cô lịch sự bằng mẫu câu 'May I...?' và hiểu câu trả lời."
+      ],
+      "vocabulary": [
+        {
+          "word": "stand up",
+          "ttsWord": "stand up",
+          "ipa": "/stænd ʌp/",
+          "meaning": "đứng lên",
+          "example": "Stand up, please!"
+        },
+        {
+          "word": "sit down",
+          "ttsWord": "sit down",
+          "ipa": "/sɪt daʊn/",
+          "meaning": "ngồi xuống",
+          "example": "Sit down, please!"
+        },
+        {
+          "word": "come here",
+          "ttsWord": "come here",
+          "ipa": "/kʌm hɪə(r)/",
+          "meaning": "đến đây",
+          "example": "Come here, please!"
+        },
+        {
+          "word": "come in",
+          "ttsWord": "come in",
+          "ipa": "/kʌm ɪn/",
+          "meaning": "vào lớp / đi vào",
+          "example": "May I come in?"
+        },
+        {
+          "word": "go out",
+          "ttsWord": "go out",
+          "ipa": "/ɡəʊ aʊt/",
+          "meaning": "ra ngoài",
+          "example": "May I go out?"
+        },
+        {
+          "word": "open",
+          "ttsWord": "open",
+          "ipa": "/ˈəʊpən/",
+          "meaning": "mở ra",
+          "example": "Open your book, please!"
+        },
+        {
+          "word": "close",
+          "ttsWord": "close",
+          "ipa": "/kləʊz/",
+          "meaning": "đóng lại, gập lại",
+          "example": "Close your book, please!"
+        },
+        {
+          "word": "be quiet / don't talk",
+          "ttsWord": "be quiet, don't talk",
+          "ipa": "/biː ˈkwaɪət/",
+          "meaning": "giữ trật tự / đừng nói chuyện",
+          "example": "Be quiet, boys!"
+        },
+        {
+          "word": "speak / write",
+          "ttsWord": "speak, write",
+          "ipa": "/spiːk / raɪt/",
+          "meaning": "nói / viết",
+          "example": "May I speak? / May I write?"
+        },
+        {
+          "word": "ask a question",
+          "ttsWord": "ask a question",
+          "ipa": "/ɑːsk ə ˈkwestʃən/",
+          "meaning": "hỏi một câu hỏi",
+          "example": "May I ask a question?"
+        },
+        {
+          "word": "good morning",
+          "ttsWord": "good morning",
+          "ipa": "/ˌɡʊd ˈmɔːnɪŋ/",
+          "meaning": "chào buổi sáng",
+          "example": "Good morning, Mr Loc."
+        },
+        {
+          "word": "sorry",
+          "ttsWord": "sorry",
+          "ipa": "/ˈsɒri/",
+          "meaning": "xin lỗi",
+          "example": "Sorry, Sir."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "[Động từ mệnh lệnh], please!",
+          "meaning": "Hãy..., làm ơn!",
+          "dialogue": [
+            {
+              "speaker": null,
+              "text": "Stand up, please!"
+            },
+            {
+              "speaker": null,
+              "text": "Open your book, please!"
+            }
+          ]
+        },
+        {
+          "pattern": "May I + [hành động]? — Yes, you can. / No, you can't.",
+          "meaning": "Em có thể... không ạ? — Được / Không được.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "May I come in, Mr Loc?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, you can."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "c",
+            "word": "come",
+            "ipa": "/kʌm/",
+            "sentence": "May I come in?"
+          },
+          {
+            "sound": "d",
+            "word": "down",
+            "ipa": "/daʊn/",
+            "sentence": "May I sit down?"
+          }
+        ],
+        "tip": "Luyện nói nối âm nhẹ nhàng ở `stand up`, `sit down`, `come in` và đọc đúng âm /k/ của `come` (không đọc là 'xăm')."
+      },
+      "chant": {
+        "title": "Song: Come in and sit down (Trang 44)",
+        "lines": [
+          "Hello, hello, Miss Minh Hien.",
+          "May I come in and sit down?",
+          "Hello, hello. Yes, you can.",
+          "Come in, sit down and study.",
+          "Open your book and read aloud: A B C D E F G!"
+        ],
+        "ttsText": "Hello, hello, Miss Minh Hien.\nMay I come in and sit down?\nHello, hello. Yes, you can.\nCome in, sit down and study.\nOpen your book and read aloud: A B C D E F G!"
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Câu 'Be quiet!' có nghĩa giống câu nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stand up!"
+            },
+            {
+              "key": "B",
+              "text": "Don't talk!"
+            },
+            {
+              "key": "C",
+              "text": "Come here!"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK trang 40: Be quiet! = Don't talk!"
+        },
+        {
+          "id": 2,
+          "question": "Muốn xin phép thầy ra ngoài, bé nói câu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "May I come in?"
+            },
+            {
+              "key": "B",
+              "text": "May I go out?"
+            },
+            {
+              "key": "C",
+              "text": "Open your book!"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'go out' là đi ra ngoài -> 'May I go out?'"
+        },
+        {
+          "id": 3,
+          "question": "Từ 'can't' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "can not / cannot"
+            },
+            {
+              "key": "B",
+              "text": "can is"
+            },
+            {
+              "key": "C",
+              "text": "can are"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Trong SGK trang 42: can't = cannot."
+        },
+        {
+          "id": 4,
+          "question": "Ghép cụm từ đúng: '______ your book, please!'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sit"
+            },
+            {
+              "key": "B",
+              "text": "Stand"
+            },
+            {
+              "key": "C",
+              "text": "Open"
+            }
+          ],
+          "answer": "C",
+          "explanation": "'Open your book' là mở sách ra (hoặc 'Close your book')."
+        },
+        {
+          "id": 5,
+          "question": "Khi cô giáo đồng ý cho vào lớp, cô nói:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, you can."
+            },
+            {
+              "key": "B",
+              "text": "No, you can't."
+            },
+            {
+              "key": "C",
+              "text": "Sorry, Sir."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Cho phép dùng 'Yes, you can.'"
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con nghe Flashcards các động tác lớp học.",
+          "Phút 4–7 (Chơi trò 'Simon says'): Ba mẹ bấm loa phát ngẫu nhiên các lệnh (`Stand up`, `Sit down`, `Open your book`, `Close your book`, `Be quiet`) để con làm động tác theo cực vui!",
+          "Phút 8–10: Con tập xin phép 2 câu 'May I go out?' / 'May I come in?' rồi làm Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò 'Simon says' bằng tiếng Anh với bé lớp 3 theo Unit 6 (stand up, sit down, open/close your book, come here, be quiet) và luyện 2 câu xin phép 'May I come in/go out?'. Mỗi lượt chỉ ra 1 lệnh ngắn."
+      }
+    },
+    {
+      "id": 7,
+      "slug": "unit-7",
+      "route": "/unit-7",
+      "book": 1,
+      "theme": "Me and My School",
+      "pages": "46–51",
+      "titleEn": "That's my school",
+      "titleVi": "Đó là trường học của mình",
+      "emoji": "📚",
+      "color": "orange",
+      "objectives": [
+        "Gọi tên các phòng học và khu vực trong trường học.",
+        "Hỏi và miêu tả đặc điểm (to, nhỏ, cũ, mới, rộng) của trường và phòng học."
+      ],
+      "vocabulary": [
+        {
+          "word": "school",
+          "ttsWord": "school",
+          "ipa": "/skuːl/",
+          "meaning": "trường học",
+          "example": "That's my school."
+        },
+        {
+          "word": "classroom",
+          "ttsWord": "classroom",
+          "ipa": "/ˈklɑːsruːm/",
+          "meaning": "phòng học, lớp học",
+          "example": "That's my classroom."
+        },
+        {
+          "word": "library",
+          "ttsWord": "library",
+          "ipa": "/ˈlaɪbrəri/",
+          "meaning": "thư viện",
+          "example": "Look at the library."
+        },
+        {
+          "word": "computer room",
+          "ttsWord": "computer room",
+          "ipa": "/kəmˈpjuːtə ruːm/",
+          "meaning": "phòng tin học / máy tính",
+          "example": "The computer room is new."
+        },
+        {
+          "word": "playground",
+          "ttsWord": "playground",
+          "ipa": "/ˈpleɪɡraʊnd/",
+          "meaning": "sân chơi",
+          "example": "The school playground is large."
+        },
+        {
+          "word": "gym",
+          "ttsWord": "gym",
+          "ipa": "/dʒɪm/",
+          "meaning": "nhà đa năng / phòng thể chất",
+          "example": "The gym is old."
+        },
+        {
+          "word": "big / small",
+          "ttsWord": "big, small",
+          "ipa": "/bɪɡ / smɔːl/",
+          "meaning": "to, lớn / nhỏ",
+          "example": "Is your classroom big? — No, it's small."
+        },
+        {
+          "word": "old / new",
+          "ttsWord": "old, new",
+          "ipa": "/əʊld / njuː/",
+          "meaning": "cũ / mới",
+          "example": "Is the library new?"
+        },
+        {
+          "word": "large",
+          "ttsWord": "large",
+          "ipa": "/lɑːdʒ/",
+          "meaning": "rộng lớn",
+          "example": "The playground is large."
+        },
+        {
+          "word": "beautiful / nice",
+          "ttsWord": "beautiful, nice",
+          "ipa": "/ˈbjuːtɪfl / naɪs/",
+          "meaning": "đẹp",
+          "example": "My school is beautiful."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "That's the/my + [phòng/khu vực].",
+          "meaning": "Kia là...",
+          "dialogue": [
+            {
+              "speaker": null,
+              "text": "That's the library."
+            },
+            {
+              "speaker": null,
+              "text": "That's my school."
+            }
+          ]
+        },
+        {
+          "pattern": "Is the/your + [phòng] + [tính từ]? — Yes, it is. / No, it isn't. It's + [tính từ].",
+          "meaning": "... có ... không? — Có / Không, nó...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Is the gym big?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, it is."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "g",
+            "word": "gym",
+            "ipa": "/dʒɪm/",
+            "sentence": "The gym is old."
+          },
+          {
+            "sound": "l",
+            "word": "look",
+            "ipa": "/lʊk/",
+            "sentence": "Look at the school."
+          }
+        ],
+        "tip": "Lưu ý chữ `g` trong `gym` đọc là /dʒ/ ('dim') chứ không phải /g/; nhớ bật âm cuối /dʒ/ của `large` và /ld/ của `old`."
+      },
+      "chant": {
+        "title": "Chant: Is your school new? (Trang 50)",
+        "lines": [
+          "Is your school new? — Yes, it is. It's new.",
+          "Is your school big? — Yes, it is. It's big.",
+          "Is your classroom large? — No, it isn't. It's small.",
+          "Is the playground small? — No, it isn't. It's large."
+        ],
+        "ttsText": "Is your school new?. Yes, it is. It's new.\nIs your school big?. Yes, it is. It's big.\nIs your classroom large?. No, it isn't. It's small.\nIs the playground small?. No, it isn't. It's large."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Nơi học sinh đọc sách ở trường gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "gym"
+            },
+            {
+              "key": "B",
+              "text": "library"
+            },
+            {
+              "key": "C",
+              "text": "playground"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'library' là thư viện."
+        },
+        {
+          "id": 2,
+          "question": "Từ trái nghĩa với 'big' (to) là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "large"
+            },
+            {
+              "key": "B",
+              "text": "small"
+            },
+            {
+              "key": "C",
+              "text": "new"
+            }
+          ],
+          "answer": "B",
+          "explanation": "big (to) >< small (nhỏ)."
+        },
+        {
+          "id": 3,
+          "question": "Chọn câu trả lời đúng: 'Is the library old?' (Thư viện mới)",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, it is."
+            },
+            {
+              "key": "B",
+              "text": "No, it isn't. It's new."
+            },
+            {
+              "key": "C",
+              "text": "No, they aren't."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trái nghĩa với 'old' (cũ) là 'new' (mới)."
+        },
+        {
+          "id": 4,
+          "question": "Phòng học máy tính trong tiếng Anh gọi là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "computer room"
+            },
+            {
+              "key": "B",
+              "text": "music room"
+            },
+            {
+              "key": "C",
+              "text": "classroom"
+            }
+          ],
+          "answer": "A",
+          "explanation": "'computer room' = phòng máy tính."
+        },
+        {
+          "id": 5,
+          "question": "Điền từ còn thiếu: '______ at the school!'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gym"
+            },
+            {
+              "key": "B",
+              "text": "Look"
+            },
+            {
+              "key": "C",
+              "text": "Large"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Cụm từ 'Look at...' nghĩa là 'Hãy nhìn vào...'"
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards tên 6 khu vực trường học và 5 tính từ miêu tả (big, small, old, new, large).",
+          "Phút 4–7: Hỏi con về chính ngôi trường Tiểu học Tân Hạnh C của con (VD: 'Is your school big?', 'Is your classroom new?') để con tự liên hệ thực tế.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy phỏng vấn bé lớp 3 về ngôi trường của bé theo Unit 7 (school, classroom, library, playground, computer room, gym + tính từ big, small, new, old, large). Hỏi từng câu dạng 'Is your...?' để bé trả lời Yes/No."
+      }
+    },
+    {
+      "id": 8,
+      "slug": "unit-8",
+      "route": "/unit-8",
+      "book": 1,
+      "theme": "Me and My School",
+      "pages": "52–57",
+      "titleEn": "This is my pen",
+      "titleVi": "Đây là cây bút của mình",
+      "emoji": "✏️",
+      "color": "emerald",
+      "objectives": [
+        "Gọi tên các đồ dùng học tập quen thuộc.",
+        "Phân biệt cách giới thiệu đồ dùng số ít (This/That is...) và số nhiều (These/Those are...)."
+      ],
+      "vocabulary": [
+        {
+          "word": "pen",
+          "ttsWord": "pen",
+          "ipa": "/pen/",
+          "meaning": "bút mực / bút bi",
+          "example": "This is my pen."
+        },
+        {
+          "word": "pencil",
+          "ttsWord": "pencil",
+          "ipa": "/ˈpensl/",
+          "meaning": "bút chì",
+          "example": "Those are my pencils."
+        },
+        {
+          "word": "rubber",
+          "ttsWord": "rubber",
+          "ipa": "/ˈrʌbə(r)/",
+          "meaning": "cục tẩy / gôm",
+          "example": "That's my rubber."
+        },
+        {
+          "word": "ruler",
+          "ttsWord": "ruler",
+          "ipa": "/ˈruːlə(r)/",
+          "meaning": "thước kẻ",
+          "example": "Those are rulers."
+        },
+        {
+          "word": "pencil case",
+          "ttsWord": "pencil case",
+          "ipa": "/ˈpensl keɪs/",
+          "meaning": "hộp bút / túi bút",
+          "example": "These are my pencil cases."
+        },
+        {
+          "word": "pencil sharpener",
+          "ttsWord": "pencil sharpener",
+          "ipa": "/ˈpensl ˈʃɑːpnə(r)/",
+          "meaning": "cái gọt bút chì",
+          "example": "That is a pencil sharpener."
+        },
+        {
+          "word": "school bag",
+          "ttsWord": "school bag",
+          "ipa": "/skuːl bæɡ/",
+          "meaning": "cặp sách",
+          "example": "This is my school bag."
+        },
+        {
+          "word": "notebook",
+          "ttsWord": "notebook",
+          "ipa": "/ˈnəʊtbʊk/",
+          "meaning": "quyển vở ghi",
+          "example": "These are my notebooks."
+        },
+        {
+          "word": "desk",
+          "ttsWord": "desk",
+          "ipa": "/desk/",
+          "meaning": "bàn học sinh",
+          "example": "This is my desk."
+        },
+        {
+          "word": "these / those",
+          "ttsWord": "these, those",
+          "ipa": "/ðiːz / ðəʊz/",
+          "meaning": "những cái này / những cái kia",
+          "example": "These are my books."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "This is / That's my + [đồ dùng số ít].",
+          "meaning": "Đây / Kia là ... của mình.",
+          "dialogue": [
+            {
+              "speaker": null,
+              "text": "This is my pen."
+            },
+            {
+              "speaker": null,
+              "text": "That's my rubber."
+            }
+          ]
+        },
+        {
+          "pattern": "These are / Those are my + [đồ dùng số nhiều].",
+          "meaning": "Đây / Kia là những ... của mình.",
+          "dialogue": [
+            {
+              "speaker": null,
+              "text": "These are my books."
+            },
+            {
+              "speaker": null,
+              "text": "Those are my pencils."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "r",
+            "word": "ruler",
+            "ipa": "/ˈruːlə(r)/",
+            "sentence": "Those are rulers."
+          },
+          {
+            "sound": "th",
+            "word": "these",
+            "ipa": "/ðiːz/",
+            "sentence": "These are pens."
+          }
+        ],
+        "tip": "Nhắc bé đặt nhẹ đầu lưỡi giữa hai hàm răng khi đọc `this`, `that`, `these`, `those` và nhớ đọc âm cuối `-s` khi nói số nhiều (`books`, `pens`, `rulers`)."
+      },
+      "chant": {
+        "title": "Chant: Look! Look! Look! (Trang 56)",
+        "lines": [
+          "Look! Look! Look! These are books. They're my books.",
+          "Look! Look! Look! These are pens. They're my pens.",
+          "Look! Look! Look! Those are robots. They're my robots.",
+          "Look! Look! Look! Those are notebooks. They're my notebooks."
+        ],
+        "ttsText": "Look! Look! Look! These are books. They're my books.\nLook! Look! Look! These are pens. They're my pens.\nLook! Look! Look! Those are robots. They're my robots.\nLook! Look! Look! Those are notebooks. They're my notebooks."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "'Cục tẩy' trong tiếng Anh (SGK lớp 3) gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ruler"
+            },
+            {
+              "key": "B",
+              "text": "rubber"
+            },
+            {
+              "key": "C",
+              "text": "notebook"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK: rubber = cục tẩy, ruler = thước kẻ."
+        },
+        {
+          "id": 2,
+          "question": "Chọn câu đúng khi chỉ 3 cây bút chì ở gần:",
+          "options": [
+            {
+              "key": "A",
+              "text": "This is my pencils."
+            },
+            {
+              "key": "B",
+              "text": "These are my pencils."
+            },
+            {
+              "key": "C",
+              "text": "That is my pencils."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Số nhiều ở gần dùng 'These are...'."
+        },
+        {
+          "id": 3,
+          "question": "Chọn câu đúng khi chỉ 1 chiếc cặp sách ở xa:",
+          "options": [
+            {
+              "key": "A",
+              "text": "That's my school bag."
+            },
+            {
+              "key": "B",
+              "text": "Those are my school bag."
+            },
+            {
+              "key": "C",
+              "text": "These are my school bag."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Số ít ở xa dùng 'That's (= That is)...'."
+        },
+        {
+          "id": 4,
+          "question": "'Hộp bút chì' trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "pencil sharpener"
+            },
+            {
+              "key": "B",
+              "text": "school bag"
+            },
+            {
+              "key": "C",
+              "text": "pencil case"
+            }
+          ],
+          "answer": "C",
+          "explanation": "pencil case = hộp bút; pencil sharpener = cái gọt bút chì."
+        },
+        {
+          "id": 5,
+          "question": "Hoàn thành câu: 'Those ______ my rulers.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "is"
+            },
+            {
+              "key": "B",
+              "text": "are"
+            },
+            {
+              "key": "C",
+              "text": "am"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'Those' đi với 'are' và danh từ số nhiều."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con lấy trực tiếp cặp sách và hộp bút thật đặt lên bàn học.",
+          "Phút 4–7: Ba mẹ chỉ vào 1 đồ vật (để gần hoặc xa) rồi đến 2–3 đồ vật để con tập nói đúng cặp `This is / That's` (1 cái) và `These are / Those are` (từ 2 cái trở lên).",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò 'Khám phá cặp sách' với bé lớp 3 theo Unit 8 (pen, pencil, rubber, ruler, pencil case, notebook, school bag). Giúp bé phân biệt số ít (This/That is) và số nhiều (These/Those are)."
+      }
+    },
+    {
+      "id": 9,
+      "slug": "unit-9",
+      "route": "/unit-9",
+      "book": 1,
+      "theme": "Me and My School",
+      "pages": "58–63",
+      "titleEn": "What colour is it?",
+      "titleVi": "Nó màu gì?",
+      "emoji": "🎨",
+      "color": "teal",
+      "objectives": [
+        "Hỏi và xác nhận đồ dùng học tập của ai (Is this/that your...?).",
+        "Nhận biết các màu sắc cơ bản và hỏi đáp màu sắc cho vật số ít (is it) và số nhiều (are they)."
+      ],
+      "vocabulary": [
+        {
+          "word": "colour",
+          "ttsWord": "colour",
+          "ipa": "/ˈkʌlə(r)/",
+          "meaning": "màu sắc",
+          "example": "What colour is it?"
+        },
+        {
+          "word": "red",
+          "ttsWord": "red",
+          "ipa": "/red/",
+          "meaning": "màu đỏ",
+          "example": "It's red."
+        },
+        {
+          "word": "blue",
+          "ttsWord": "blue",
+          "ipa": "/bluː/",
+          "meaning": "màu xanh da trời",
+          "example": "It's blue."
+        },
+        {
+          "word": "green",
+          "ttsWord": "green",
+          "ipa": "/ɡriːn/",
+          "meaning": "màu xanh lá cây",
+          "example": "They're green."
+        },
+        {
+          "word": "yellow",
+          "ttsWord": "yellow",
+          "ipa": "/ˈjeləʊ/",
+          "meaning": "màu vàng",
+          "example": "It's yellow."
+        },
+        {
+          "word": "orange",
+          "ttsWord": "orange",
+          "ipa": "/ˈɒrɪndʒ/",
+          "meaning": "màu da cam",
+          "example": "It's orange."
+        },
+        {
+          "word": "black",
+          "ttsWord": "black",
+          "ipa": "/blæk/",
+          "meaning": "màu đen",
+          "example": "They're black."
+        },
+        {
+          "word": "white",
+          "ttsWord": "white",
+          "ipa": "/waɪt/",
+          "meaning": "màu trắng",
+          "example": "It's white."
+        },
+        {
+          "word": "brown",
+          "ttsWord": "brown",
+          "ipa": "/braʊn/",
+          "meaning": "màu nâu",
+          "example": "They're brown."
+        },
+        {
+          "word": "bookcase",
+          "ttsWord": "bookcase",
+          "ipa": "/ˈbʊkkeɪs/",
+          "meaning": "tủ sách / giá sách",
+          "example": "That is my bookcase."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Is this/that your + [đồ dùng]? — Yes, it is. / No, it isn't.",
+          "meaning": "Đây/Kia có phải ... của bạn không?",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Is this your school bag?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, it is."
+            }
+          ]
+        },
+        {
+          "pattern": "What colour is it / your + [vật số ít]? — It's + [màu].",
+          "meaning": "Nó màu gì? — Nó màu...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What colour is your box?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's red."
+            }
+          ]
+        },
+        {
+          "pattern": "What colour are they / your + [vật số nhiều]? — They're + [màu].",
+          "meaning": "Chúng màu gì? — Chúng màu...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What colour are your pencils?"
+            },
+            {
+              "speaker": "B",
+              "text": "They're green."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "i",
+            "word": "it",
+            "ipa": "/ɪt/",
+            "sentence": "What colour is it?"
+          },
+          {
+            "sound": "o",
+            "word": "orange",
+            "ipa": "/ˈɒrɪndʒ/",
+            "sentence": "It's orange."
+          }
+        ],
+        "tip": "Chú ý âm cuối /t/ ở `white`, /k/ ở `black`, /d/ ở `red` và âm /dʒ/ ở cuối `orange`."
+      },
+      "chant": {
+        "title": "Chant: What colour is it? (Trang 62)",
+        "lines": [
+          "What colour is it? — It's red. It's red.",
+          "What colour is it? — It's green. It's green.",
+          "What colour is it? — It's orange. It's orange.",
+          "What colour are they? — They're blue. They're brown. They're black."
+        ],
+        "ttsText": "What colour is it?. It's red. It's red.\nWhat colour is it?. It's green. It's green.\nWhat colour is it?. It's orange. It's orange.\nWhat colour are they?. They're blue. They're brown. They're black."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Hỏi màu sắc của 1 chiếc thước kẻ, bé nói:",
+          "options": [
+            {
+              "key": "A",
+              "text": "What colour are they?"
+            },
+            {
+              "key": "B",
+              "text": "What colour is it?"
+            },
+            {
+              "key": "C",
+              "text": "Is this your ruler?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "1 đồ vật (số ít) dùng 'What colour is it?'."
+        },
+        {
+          "id": 2,
+          "question": "Trả lời câu hỏi 'What colour are your rubbers?' (màu xanh lá):",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's green."
+            },
+            {
+              "key": "B",
+              "text": "They're green."
+            },
+            {
+              "key": "C",
+              "text": "They're blue."
+            }
+          ],
+          "answer": "B",
+          "explanation": "'rubbers' là số nhiều -> 'They're...'; màu xanh lá là 'green'."
+        },
+        {
+          "id": 3,
+          "question": "Màu xanh da trời và màu nâu trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "blue – brown"
+            },
+            {
+              "key": "B",
+              "text": "black – white"
+            },
+            {
+              "key": "C",
+              "text": "green – yellow"
+            }
+          ],
+          "answer": "A",
+          "explanation": "blue = xanh da trời, brown = nâu."
+        },
+        {
+          "id": 4,
+          "question": "Điền từ còn thiếu: 'Is ______ your pen? — No, it isn't.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "they"
+            },
+            {
+              "key": "B",
+              "text": "that"
+            },
+            {
+              "key": "C",
+              "text": "are"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Số ít dùng 'this' hoặc 'that'."
+        },
+        {
+          "id": 5,
+          "question": "Từ 'bookcase' nghĩa là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "hộp bút"
+            },
+            {
+              "key": "B",
+              "text": "tủ sách"
+            },
+            {
+              "key": "C",
+              "text": "cặp sách"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong Glossary trang 74: bookcase = tủ sách."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con xem bộ bút màu và đọc tên 8 màu sắc theo Flashcards.",
+          "Phút 4–7 (Săn tìm màu sắc trong nhà): Ba mẹ nói tên màu (hoặc bấm loa), con chạy đi chỉ vào đồ vật có màu đó và nói 'It's red / blue / yellow...'.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò 'Săn màu sắc' với bé lớp 3 theo Unit 9 (red, blue, green, yellow, orange, black, white, brown). Hỏi bé màu sắc của cặp sách, bút chì, cục tẩy bằng cả câu số ít 'What colour is...' và số nhiều 'What colour are...'."
+      }
+    },
+    {
+      "id": 10,
+      "slug": "unit-10",
+      "route": "/unit-10",
+      "book": 1,
+      "theme": "Me and My School",
+      "pages": "64–69",
+      "titleEn": "What do you do at break time?",
+      "titleVi": "Bạn làm gì vào giờ ra chơi?",
+      "emoji": "🏸",
+      "color": "cyan",
+      "objectives": [
+        "Hỏi và trả lời về các hoạt động thể thao, trò chơi vào giờ ra chơi.",
+        "Diễn đạt sở thích (thích hoặc không thích một trò chơi/môn thể thao)."
+      ],
+      "vocabulary": [
+        {
+          "word": "break time",
+          "ttsWord": "break time",
+          "ipa": "/breɪk taɪm/",
+          "meaning": "giờ ra chơi",
+          "example": "What do you do at break time?"
+        },
+        {
+          "word": "play",
+          "ttsWord": "play",
+          "ipa": "/pleɪ/",
+          "meaning": "chơi",
+          "example": "I play badminton."
+        },
+        {
+          "word": "like",
+          "ttsWord": "like",
+          "ipa": "/laɪk/",
+          "meaning": "thích",
+          "example": "Do you like chess?"
+        },
+        {
+          "word": "badminton",
+          "ttsWord": "badminton",
+          "ipa": "/ˈbædmɪntən/",
+          "meaning": "cầu lông",
+          "example": "I play badminton."
+        },
+        {
+          "word": "football",
+          "ttsWord": "football",
+          "ipa": "/ˈfʊtbɔːl/",
+          "meaning": "bóng đá",
+          "example": "I play football."
+        },
+        {
+          "word": "basketball",
+          "ttsWord": "basketball",
+          "ipa": "/ˈbɑːskɪtbɔːl/",
+          "meaning": "bóng rổ",
+          "example": "I like basketball."
+        },
+        {
+          "word": "table tennis",
+          "ttsWord": "table tennis",
+          "ipa": "/ˈteɪbl ˈtenɪs/",
+          "meaning": "bóng bàn",
+          "example": "I play table tennis."
+        },
+        {
+          "word": "chess",
+          "ttsWord": "chess",
+          "ipa": "/tʃes/",
+          "meaning": "cờ (cờ vua)",
+          "example": "I play chess."
+        },
+        {
+          "word": "skipping",
+          "ttsWord": "skipping",
+          "ipa": "/ˈskɪpɪŋ/",
+          "meaning": "nhảy dây",
+          "example": "Do you like skipping?"
+        },
+        {
+          "word": "skating",
+          "ttsWord": "skating",
+          "ipa": "/ˈskeɪtɪŋ/",
+          "meaning": "trượt pa-tanh / trượt băng",
+          "example": "I like skating."
+        },
+        {
+          "word": "hide-and-seek",
+          "ttsWord": "hide-and-seek",
+          "ipa": "/ˌhaɪd ən ˈsiːk/",
+          "meaning": "trò trốn tìm",
+          "example": "Let's play hide-and-seek."
+        },
+        {
+          "word": "blind man's bluff",
+          "ttsWord": "blind man's bluff",
+          "ipa": "/ˌblaɪnd mænz ˈblʌf/",
+          "meaning": "bịt mắt bắt dê",
+          "example": "Do you like blind man's bluff?"
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "What do you do at break time? — I play + [môn/trò chơi].",
+          "meaning": "Bạn làm gì vào giờ ra chơi? — Mình chơi...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What do you do at break time, Mai?"
+            },
+            {
+              "speaker": "B",
+              "text": "I play badminton."
+            }
+          ]
+        },
+        {
+          "pattern": "Do you like + [môn/trò chơi]? — Yes, I do. / No, I don't.",
+          "meaning": "Bạn có thích... không? — Có / Không.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Do you like hide-and-seek?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, I don't. I like basketball."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "bl",
+            "word": "blind",
+            "ipa": "/blaɪnd/",
+            "sentence": "Do you like blind man's bluff?"
+          },
+          {
+            "sound": "sk",
+            "word": "skating",
+            "ipa": "/ˈskeɪtɪŋ/",
+            "sentence": "I like skating."
+          }
+        ],
+        "tip": "Rèn tổ hợp phụ âm đầu /bl/ trong `blind` và /sk/ trong `skating`, `skipping` (đọc liền hơi, không thêm âm 'ờ' ở giữa)."
+      },
+      "chant": {
+        "title": "Chant: What do you do at break time? (Trang 68)",
+        "lines": [
+          "Break time. Break time.",
+          "What do you do at break time? — I play chess.",
+          "What do you do at break time? — I play badminton.",
+          "What do you do at break time? — I play table tennis.",
+          "What do you do at break time? — I play hide-and-seek."
+        ],
+        "ttsText": "Break time. Break time.\nWhat do you do at break time?. I play chess.\nWhat do you do at break time?. I play badminton.\nWhat do you do at break time?. I play table tennis.\nWhat do you do at break time?. I play hide-and-seek."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Trò chơi 'trốn tìm' trong tiếng Anh gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "skipping"
+            },
+            {
+              "key": "B",
+              "text": "hide-and-seek"
+            },
+            {
+              "key": "C",
+              "text": "blind man's bluff"
+            }
+          ],
+          "answer": "B",
+          "explanation": "hide-and-seek = trốn tìm; blind man's bluff = bịt mắt bắt dê."
+        },
+        {
+          "id": 2,
+          "question": "Trả lời câu hỏi 'Do you like football?' (Có thích):",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, it is."
+            },
+            {
+              "key": "B",
+              "text": "Yes, I do."
+            },
+            {
+              "key": "C",
+              "text": "Yes, they are."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Câu hỏi với 'Do you...?' -> trả lời 'Yes, I do.' hoặc 'No, I don't.'"
+        },
+        {
+          "id": 3,
+          "question": "Môn 'cầu lông' và 'bóng bàn' trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "badminton – table tennis"
+            },
+            {
+              "key": "B",
+              "text": "basketball – chess"
+            },
+            {
+              "key": "C",
+              "text": "football – skating"
+            }
+          ],
+          "answer": "A",
+          "explanation": "badminton = cầu lông, table tennis = bóng bàn."
+        },
+        {
+          "id": 4,
+          "question": "Hoàn thành câu: 'What do you do at ______ time?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "play"
+            },
+            {
+              "key": "B",
+              "text": "break"
+            },
+            {
+              "key": "C",
+              "text": "like"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'break time' = giờ ra chơi."
+        },
+        {
+          "id": 5,
+          "question": "Từ nào có tổ hợp âm đầu 'sk'?",
+          "options": [
+            {
+              "key": "A",
+              "text": "blind"
+            },
+            {
+              "key": "B",
+              "text": "chess"
+            },
+            {
+              "key": "C",
+              "text": "skating"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Phonics Unit 10: sk - skating."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards các môn thể thao và trò chơi giờ ra chơi.",
+          "Phút 4–7: Hỏi con 'What do you do at break time?' và 'Do you like...?' với 3–4 trò chơi để con diễn tả thật về sở thích của mình.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy hỏi chuyện bé lớp 3 về giờ ra chơi theo Unit 10 (badminton, football, chess, basketball, table tennis, skipping, skating, hide-and-seek). Dùng 2 mẫu câu 'What do you do at break time?' và 'Do you like...?'."
+      }
+    },
+    {
+      "id": 11,
+      "slug": "unit-11",
+      "route": "/unit-11",
+      "book": 2,
+      "theme": "Me and My Family",
+      "pages": "6–11",
+      "titleEn": "This is my family",
+      "titleVi": "Đây là gia đình của mình",
+      "emoji": "👨‍👩‍👧‍👦",
+      "color": "rose",
+      "objectives": [
+        "Gọi tên các thành viên trong gia đình (ông, bà, bố, mẹ, anh/em trai, chị/em gái).",
+        "Hỏi và nói được tuổi của từng thành viên trong gia đình (mở rộng số đếm trên 10)."
+      ],
+      "vocabulary": [
+        {
+          "word": "family",
+          "ttsWord": "family",
+          "ipa": "/ˈfæməli/",
+          "meaning": "gia đình",
+          "example": "This is a photo of my family."
+        },
+        {
+          "word": "grandfather",
+          "ttsWord": "grandfather",
+          "ipa": "/ˈɡrænfɑːðə(r)/",
+          "meaning": "ông (nội/ngoại)",
+          "example": "He's my grandfather."
+        },
+        {
+          "word": "grandmother",
+          "ttsWord": "grandmother",
+          "ipa": "/ˈɡrænmʌðə(r)/",
+          "meaning": "bà (nội/ngoại)",
+          "example": "My grandmother's sixty-five."
+        },
+        {
+          "word": "father",
+          "ttsWord": "father",
+          "ipa": "/ˈfɑːðə(r)/",
+          "meaning": "bố / cha",
+          "example": "He's my father."
+        },
+        {
+          "word": "mother",
+          "ttsWord": "mother",
+          "ipa": "/ˈmʌðə(r)/",
+          "meaning": "mẹ / má",
+          "example": "She's my mother."
+        },
+        {
+          "word": "brother",
+          "ttsWord": "brother",
+          "ipa": "/ˈbrʌðə(r)/",
+          "meaning": "anh trai / em trai",
+          "example": "That's my brother."
+        },
+        {
+          "word": "sister",
+          "ttsWord": "sister",
+          "ipa": "/ˈsɪstə(r)/",
+          "meaning": "chị gái / em gái",
+          "example": "She's my sister."
+        },
+        {
+          "word": "man / woman",
+          "ttsWord": "man, woman",
+          "ipa": "/mæn / ˈwʊmən/",
+          "meaning": "người đàn ông / phụ nữ",
+          "example": "Who's that man?"
+        },
+        {
+          "word": "photo",
+          "ttsWord": "photo",
+          "ipa": "/ˈfəʊtəʊ/",
+          "meaning": "bức ảnh",
+          "example": "This is a photo of Mai's family."
+        },
+        {
+          "word": "young",
+          "ttsWord": "young",
+          "ipa": "/jʌŋ/",
+          "meaning": "trẻ",
+          "example": "Really? He's young!"
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Who's that (man/woman)? — He's/She's my + [thành viên].",
+          "meaning": "Người kia là ai? — Ông/Bà/Bố/Mẹ... ấy là...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Who's that man?"
+            },
+            {
+              "speaker": "B",
+              "text": "He's my father."
+            }
+          ]
+        },
+        {
+          "pattern": "How old is your + [thành viên]? — He's/She's + [tuổi].",
+          "meaning": "... của bạn bao nhiêu tuổi? — Ông/Bà/Bố/Mẹ... tuổi.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How old is your grandmother?"
+            },
+            {
+              "speaker": "B",
+              "text": "She's sixty-five."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "br",
+            "word": "brother",
+            "ipa": "/ˈbrʌðə(r)/",
+            "sentence": "That's my brother."
+          },
+          {
+            "sound": "gr",
+            "word": "grandmother",
+            "ipa": "/ˈɡrænmʌðə(r)/",
+            "sentence": "My grandmother's fifty-five years old."
+          }
+        ],
+        "tip": "Phân biệt rõ `He's` (nam: ông, bố, anh/em trai) và `She's` (nữ: bà, mẹ, chị/em gái); luyện âm /br/ và /gr/ không đọc tách rời."
+      },
+      "chant": {
+        "title": "Chant: How old is he? (Trang 10)",
+        "lines": [
+          "How old is he? — He's eight. He's eight years old.",
+          "How old is she? — She's nine. She's nine years old.",
+          "How old are you? — I'm ten. I'm ten years old."
+        ],
+        "ttsText": "How old is he?. He's eight. He's eight years old.\nHow old is she?. She's nine. She's nine years old.\nHow old are you?. I'm ten. I'm ten years old."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Chọn đại từ đúng cho 'mother' (mẹ):",
+          "options": [
+            {
+              "key": "A",
+              "text": "He's my mother."
+            },
+            {
+              "key": "B",
+              "text": "She's my mother."
+            },
+            {
+              "key": "C",
+              "text": "It's my mother."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Mẹ là nữ nên dùng 'She's (= She is)'."
+        },
+        {
+          "id": 2,
+          "question": "Nghĩa của từ 'grandfather' và 'brother' là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "ông – anh/em trai"
+            },
+            {
+              "key": "B",
+              "text": "bà – chị/em gái"
+            },
+            {
+              "key": "C",
+              "text": "bố – mẹ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "grandfather = ông, brother = anh/em trai."
+        },
+        {
+          "id": 3,
+          "question": "Điền từ còn thiếu: 'How old ______ your father? — He's forty-two.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "are"
+            },
+            {
+              "key": "B",
+              "text": "am"
+            },
+            {
+              "key": "C",
+              "text": "is"
+            }
+          ],
+          "answer": "C",
+          "explanation": "'your father' là số ít nên dùng 'is'."
+        },
+        {
+          "id": 4,
+          "question": "Số 'sixty-five' là số bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "56"
+            },
+            {
+              "key": "B",
+              "text": "65"
+            },
+            {
+              "key": "C",
+              "text": "45"
+            }
+          ],
+          "answer": "B",
+          "explanation": "sixty (60) + five (5) = 65."
+        },
+        {
+          "id": 5,
+          "question": "Từ nào chứa tổ hợp âm 'gr'?",
+          "options": [
+            {
+              "key": "A",
+              "text": "brother"
+            },
+            {
+              "key": "B",
+              "text": "father"
+            },
+            {
+              "key": "C",
+              "text": "grandmother"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Phonics Unit 11: gr - grandmother."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards 6 thành viên gia đình.",
+          "Phút 4–7: Mở 1 tấm ảnh gia đình thật trên điện thoại, cho con chỉ vào từng người và nói 2 câu: `He's/She's my...` và tuổi thật của người đó.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy trò chuyện với bé lớp 3 về gia đình theo Unit 11 (grandfather, grandmother, father, mother, brother, sister). Hỏi 'Who's that?' và 'How old is your father/mother?' để bé tập dùng đúng He's và She's."
+      }
+    },
+    {
+      "id": 12,
+      "slug": "unit-12",
+      "route": "/unit-12",
+      "book": 2,
+      "theme": "Me and My Family",
+      "pages": "12–17",
+      "titleEn": "This is my house",
+      "titleVi": "Đây là ngôi nhà của mình",
+      "emoji": "🏡",
+      "color": "amber",
+      "objectives": [
+        "Gọi tên các phòng và khu vực quanh ngôi nhà.",
+        "Giới thiệu ngôi nhà bằng 'There's a...' và hỏi đáp sự tồn tại 'Is there a...?'."
+      ],
+      "vocabulary": [
+        {
+          "word": "house",
+          "ttsWord": "house",
+          "ipa": "/haʊs/",
+          "meaning": "ngôi nhà",
+          "example": "This is my house."
+        },
+        {
+          "word": "living room",
+          "ttsWord": "living room",
+          "ipa": "/ˈlɪvɪŋ ruːm/",
+          "meaning": "phòng khách",
+          "example": "This is the living room."
+        },
+        {
+          "word": "kitchen",
+          "ttsWord": "kitchen",
+          "ipa": "/ˈkɪtʃɪn/",
+          "meaning": "phòng bếp",
+          "example": "This is the kitchen."
+        },
+        {
+          "word": "bathroom",
+          "ttsWord": "bathroom",
+          "ipa": "/ˈbɑːθruːm/",
+          "meaning": "phòng tắm",
+          "example": "Is there a bathroom?"
+        },
+        {
+          "word": "bedroom",
+          "ttsWord": "bedroom",
+          "ipa": "/ˈbedruːm/",
+          "meaning": "phòng ngủ",
+          "example": "There's a bedroom."
+        },
+        {
+          "word": "dining room",
+          "ttsWord": "dining room",
+          "ipa": "/ˈdaɪnɪŋ ruːm/",
+          "meaning": "phòng ăn",
+          "example": "There's a dining room."
+        },
+        {
+          "word": "garden",
+          "ttsWord": "garden",
+          "ipa": "/ˈɡɑːdn/",
+          "meaning": "khu vườn",
+          "example": "There's a garden over there."
+        },
+        {
+          "word": "yard",
+          "ttsWord": "yard",
+          "ipa": "/jɑːd/",
+          "meaning": "cái sân",
+          "example": "Is there a yard?"
+        },
+        {
+          "word": "pond",
+          "ttsWord": "pond",
+          "ipa": "/pɒnd/",
+          "meaning": "cái ao",
+          "example": "There is a pond in the garden."
+        },
+        {
+          "word": "fence / gate / tree",
+          "ttsWord": "fence, gate, tree",
+          "ipa": "/fens / ɡeɪt / triː/",
+          "meaning": "hàng rào / cổng / cái cây",
+          "example": "Is there a fence?"
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "There's a + [phòng/khu vực]. — It's very nice!",
+          "meaning": "Có một... — Nó rất đẹp!",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "There's a garden over there."
+            },
+            {
+              "speaker": "B",
+              "text": "Wow! It's very nice!"
+            }
+          ]
+        },
+        {
+          "pattern": "Is there a + [sự vật]? — Yes, there is. / No, there isn't.",
+          "meaning": "Có một... không? — Có / Không có.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Is there a pond?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, there is."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "ch",
+            "word": "kitchen",
+            "ipa": "/ˈkɪtʃɪn/",
+            "sentence": "This is the kitchen."
+          },
+          {
+            "sound": "th",
+            "word": "bathroom",
+            "ipa": "/ˈbɑːθruːm/",
+            "sentence": "Is there a bathroom?"
+          }
+        ],
+        "tip": "Nhắc bé đọc rõ âm /tʃ/ ở giữa từ `kitchen` và thổi nhẹ âm /θ/ của `bathroom` (không đọc thành 'bát rum')."
+      },
+      "chant": {
+        "title": "Chant: Is there a garden? (Trang 16)",
+        "lines": [
+          "Is there a garden behind the house? — Yes, there is.",
+          "Is there a yard behind the house? — Yes, there is.",
+          "Is there a gate behind the house? — No, there isn't.",
+          "Is there a pond behind the house? — No, there isn't."
+        ],
+        "ttsText": "Is there a garden behind the house?. Yes, there is.\nIs there a yard behind the house?. Yes, there is.\nIs there a gate behind the house?. No, there isn't.\nIs there a pond behind the house?. No, there isn't."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Phòng nơi gia đình nấu ăn gọi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "bedroom"
+            },
+            {
+              "key": "B",
+              "text": "kitchen"
+            },
+            {
+              "key": "C",
+              "text": "living room"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'kitchen' = phòng bếp."
+        },
+        {
+          "id": 2,
+          "question": "Trả lời câu hỏi 'Is there a garden?' (Không có):",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, it isn't."
+            },
+            {
+              "key": "B",
+              "text": "No, there isn't."
+            },
+            {
+              "key": "C",
+              "text": "No, they aren't."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Câu hỏi 'Is there...?' trả lời 'Yes, there is.' / 'No, there isn't.'"
+        },
+        {
+          "id": 3,
+          "question": "Các từ 'yard, fence, gate' lần lượt có nghĩa là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "sân – hàng rào – cổng"
+            },
+            {
+              "key": "B",
+              "text": "ao – cây – vườn"
+            },
+            {
+              "key": "C",
+              "text": "bếp – phòng ngủ – phòng tắm"
+            }
+          ],
+          "answer": "A",
+          "explanation": "yard = sân, fence = hàng rào, gate = cổng."
+        },
+        {
+          "id": 4,
+          "question": "Hoàn thành câu: '______ a living room in my house.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "There's"
+            },
+            {
+              "key": "B",
+              "text": "They're"
+            },
+            {
+              "key": "C",
+              "text": "Are there"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Số ít 'a living room' đi với 'There's (= There is)'."
+        },
+        {
+          "id": 5,
+          "question": "Từ nào chứa âm 'th' /θ/?",
+          "options": [
+            {
+              "key": "A",
+              "text": "kitchen"
+            },
+            {
+              "key": "B",
+              "text": "bathroom"
+            },
+            {
+              "key": "C",
+              "text": "garden"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Phonics Unit 12: th - bathroom."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards tên các phòng trong nhà.",
+          "Phút 4–7 (Tour thăm nhà 2 phút): Cho con đi một vòng chỉ vào phòng khách, bếp, phòng ngủ, sân/vườn nhà mình và nói `This is the living room / kitchen...`.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy hỏi thăm về ngôi nhà của bé lớp 3 theo Unit 12 (living room, kitchen, bathroom, bedroom, dining room, garden, yard, pond, fence, gate). Hỏi câu 'Is there a...?' để bé trả lời Yes, there is / No, there isn't."
+      }
+    },
+    {
+      "id": 13,
+      "slug": "unit-13",
+      "route": "/unit-13",
+      "book": 2,
+      "theme": "Me and My Family",
+      "pages": "18–23",
+      "titleEn": "Where's my book?",
+      "titleVi": "Quyển sách của con ở đâu?",
+      "emoji": "📖",
+      "color": "sky",
+      "objectives": [
+        "Hỏi và trả lời vị trí của đồ vật số ít (Where's...?) và số nhiều (Where are...?).",
+        "Sử dụng đúng giới từ chỉ vị trí: on, under, near, behind, next to, here, there."
+      ],
+      "vocabulary": [
+        {
+          "word": "where",
+          "ttsWord": "where",
+          "ipa": "/weə(r)/",
+          "meaning": "ở đâu",
+          "example": "Where's my book?"
+        },
+        {
+          "word": "here / there",
+          "ttsWord": "here, there",
+          "ipa": "/hɪə(r) / ðeə(r)/",
+          "meaning": "ở đây / ở kia",
+          "example": "It's here, on the chair."
+        },
+        {
+          "word": "poster",
+          "ttsWord": "poster",
+          "ipa": "/ˈpəʊstə(r)/",
+          "meaning": "tấm áp phích",
+          "example": "Where are my posters?"
+        },
+        {
+          "word": "picture",
+          "ttsWord": "picture",
+          "ipa": "/ˈpɪktʃə(r)/",
+          "meaning": "bức tranh",
+          "example": "The picture is on the wall."
+        },
+        {
+          "word": "bed / chair / table",
+          "ttsWord": "bed, chair, table",
+          "ipa": "/bed / tʃeə(r) / ˈteɪbl/",
+          "meaning": "giường / ghế / bàn",
+          "example": "It's under the bed."
+        },
+        {
+          "word": "coat",
+          "ttsWord": "coat",
+          "ipa": "/kəʊt/",
+          "meaning": "áo khoác",
+          "example": "My coat is on the bed."
+        },
+        {
+          "word": "ball",
+          "ttsWord": "ball",
+          "ipa": "/bɔːl/",
+          "meaning": "quả bóng",
+          "example": "Where's the ball?"
+        },
+        {
+          "word": "wall",
+          "ttsWord": "wall",
+          "ipa": "/wɔːl/",
+          "meaning": "bức tường",
+          "example": "They're on the wall."
+        },
+        {
+          "word": "on / under",
+          "ttsWord": "on, under",
+          "ipa": "/ɒn / ˈʌndə(r)/",
+          "meaning": "ở trên / ở dưới",
+          "example": "It's under the chair."
+        },
+        {
+          "word": "near / behind",
+          "ttsWord": "near, behind",
+          "ipa": "/nɪə(r) / bɪˈhaɪnd/",
+          "meaning": "ở gần / ở đằng sau",
+          "example": "They're behind the door."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Where's the + [vật số ít]? — It's here/there / [vị trí].",
+          "meaning": "... ở đâu? — Nó ở đây/kia/trên/dưới...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Where's the ball?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's under the bed."
+            }
+          ]
+        },
+        {
+          "pattern": "Where are the + [vật số nhiều]? — They're + [vị trí].",
+          "meaning": "Những ... ở đâu? — Chúng ở...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Where are the posters?"
+            },
+            {
+              "speaker": "B",
+              "text": "They're on the wall."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "ch",
+            "word": "chair",
+            "ipa": "/tʃeə(r)/",
+            "sentence": "It's under the chair."
+          },
+          {
+            "sound": "wh",
+            "word": "where",
+            "ipa": "/weə(r)/",
+            "sentence": "Where's the ball?"
+          }
+        ],
+        "tip": "Lưu ý phân biệt `Where's` (cho 1 vật -> trả lời `It's`) và `Where are` (cho nhiều vật -> trả lời `They're`)."
+      },
+      "chant": {
+        "title": "Song: The poster and the ball (Trang 19)",
+        "lines": [
+          "The poster's on the wall.",
+          "The ball's under the bed.",
+          "The poster's on the wall. E-I-E-I-O.",
+          "The ball's under the bed. E-I-E-I-O."
+        ],
+        "ttsText": "The poster's on the wall.\nThe ball's under the bed.\nThe poster's on the wall. E-I-E-I-O.\nThe ball's under the bed. E-I-E-I-O."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Giới từ 'ở dưới' và 'ở đằng sau' lần lượt là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "on – near"
+            },
+            {
+              "key": "B",
+              "text": "under – behind"
+            },
+            {
+              "key": "C",
+              "text": "here – there"
+            }
+          ],
+          "answer": "B",
+          "explanation": "under = ở dưới, behind = ở đằng sau."
+        },
+        {
+          "id": 2,
+          "question": "Chọn câu hỏi đúng cho nhiều tấm áp phích (posters):",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where's the posters?"
+            },
+            {
+              "key": "B",
+              "text": "Where are the posters?"
+            },
+            {
+              "key": "C",
+              "text": "Where is the posters?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "'posters' là số nhiều nên dùng 'Where are...'."
+        },
+        {
+          "id": 3,
+          "question": "Trả lời câu hỏi 'Where is Phong's coat?' (ở trên giường):",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is on the bed."
+            },
+            {
+              "key": "B",
+              "text": "They are on the bed."
+            },
+            {
+              "key": "C",
+              "text": "It is under the wall."
+            }
+          ],
+          "answer": "A",
+          "explanation": "'coat' là số ít -> 'It is'; trên giường -> 'on the bed'."
+        },
+        {
+          "id": 4,
+          "question": "Từ 'poster' và 'coat' nghĩa là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "áp phích – áo khoác"
+            },
+            {
+              "key": "B",
+              "text": "bức tranh – quả bóng"
+            },
+            {
+              "key": "C",
+              "text": "cái ghế – cái giường"
+            }
+          ],
+          "answer": "A",
+          "explanation": "poster = tấm áp phích, coat = áo khoác."
+        },
+        {
+          "id": 5,
+          "question": "Từ 'Where's' là viết tắt của:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where are"
+            },
+            {
+              "key": "B",
+              "text": "Where is"
+            },
+            {
+              "key": "C",
+              "text": "What is"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK trang 18: where's = where is."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards đồ vật phòng ngủ và 4 giới từ (on, under, near, behind).",
+          "Phút 4–7 (Giấu quả bóng/quyển vở): Ba mẹ đặt 1 quyển vở lên bàn (`on`), xuống gầm ghế (`under`), sau cửa (`behind`) rồi hỏi 'Where's the book?' để con đáp nhanh.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò 'Tìm đồ vật trong phòng ngủ' với bé lớp 3 theo Unit 13 (poster, bed, chair, picture, coat, ball + on, under, near, behind). Dùng cả 'Where's...?' và 'Where are...?'."
+      }
+    },
+    {
+      "id": 14,
+      "slug": "unit-14",
+      "route": "/unit-14",
+      "book": 2,
+      "theme": "Me and My Family",
+      "pages": "24–29",
+      "titleEn": "Are there any posters in the room?",
+      "titleVi": "Có tấm áp phích nào trong phòng không?",
+      "emoji": "🛋️",
+      "color": "indigo",
+      "objectives": [
+        "Hỏi và trả lời xem trong phòng có những đồ vật nào không (số nhiều: Are there any...?).",
+        "Hỏi và đếm số lượng đồ vật trong phòng bằng 'How many... are there?'."
+      ],
+      "vocabulary": [
+        {
+          "word": "map",
+          "ttsWord": "map",
+          "ipa": "/mæp/",
+          "meaning": "bản đồ",
+          "example": "Are there any maps in the room?"
+        },
+        {
+          "word": "sofa",
+          "ttsWord": "sofa",
+          "ipa": "/ˈsəʊfə/",
+          "meaning": "ghế sô-pha",
+          "example": "There's a sofa in the living room."
+        },
+        {
+          "word": "wardrobe",
+          "ttsWord": "wardrobe",
+          "ipa": "/ˈwɔːdrəʊb/",
+          "meaning": "tủ quần áo",
+          "example": "There is one wardrobe."
+        },
+        {
+          "word": "cupboard",
+          "ttsWord": "cupboard",
+          "ipa": "/ˈkʌbəd/",
+          "meaning": "tủ bát đĩa / tủ trà",
+          "example": "There is a TV on the cupboard."
+        },
+        {
+          "word": "fan",
+          "ttsWord": "fan",
+          "ipa": "/fæn/",
+          "meaning": "cái quạt",
+          "example": "There's a fan on the wall."
+        },
+        {
+          "word": "mirror",
+          "ttsWord": "mirror",
+          "ipa": "/ˈmɪrə(r)/",
+          "meaning": "gương soi",
+          "example": "How many mirrors are there?"
+        },
+        {
+          "word": "door / window",
+          "ttsWord": "door, window",
+          "ipa": "/dɔː(r) / ˈwɪndəʊ/",
+          "meaning": "cửa ra vào / cửa sổ",
+          "example": "There are two windows and one door."
+        },
+        {
+          "word": "cup",
+          "ttsWord": "cup",
+          "ipa": "/kʌp/",
+          "meaning": "cái cốc / tách",
+          "example": "There's a cup on the table."
+        },
+        {
+          "word": "lamp",
+          "ttsWord": "lamp",
+          "ipa": "/læmp/",
+          "meaning": "cái đèn bàn",
+          "example": "There is a lamp on the desk."
+        },
+        {
+          "word": "how many / count",
+          "ttsWord": "how many, count",
+          "ipa": "/haʊ ˈmeni / kaʊnt/",
+          "meaning": "có bao nhiêu / đếm",
+          "example": "Let's count them."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Are there any + [vật số nhiều] + in the room? — Yes, there are. / No, there aren't.",
+          "meaning": "Có ... nào trong phòng không? — Có / Không.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Are there any chairs in the room?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, there are."
+            }
+          ]
+        },
+        {
+          "pattern": "How many + [vật số nhiều] + are there? — There are + [số lượng].",
+          "meaning": "Có bao nhiêu ...? — Có...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How many cups are there?"
+            },
+            {
+              "speaker": "B",
+              "text": "There are six."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "a",
+            "word": "fan",
+            "ipa": "/fæn/",
+            "sentence": "There's a fan on the wall."
+          },
+          {
+            "sound": "u",
+            "word": "cup",
+            "ipa": "/kʌp/",
+            "sentence": "There's a cup on the table."
+          }
+        ],
+        "tip": "Lưu ý `cupboard` đọc là /ˈkʌbəd/ (âm 'p' bị câm, không đọc là 'cắp-bo'); sau `How many` danh từ luôn ở dạng số nhiều có `-s`."
+      },
+      "chant": {
+        "title": "Chant: How many desks? (Trang 28)",
+        "lines": [
+          "How many, how many, how many desks are there? — One, one, there's one.",
+          "How many, how many, how many maps are there? — Two, two, there are two.",
+          "How many, how many, how many lamps are there? — Three, three, there are three."
+        ],
+        "ttsText": "How many, how many, how many desks are there?. One, one, there's one.\nHow many, how many, how many maps are there?. Two, two, there are two.\nHow many, how many, how many lamps are there?. Three, three, there are three."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Tủ quần áo và gương soi trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "wardrobe – mirror"
+            },
+            {
+              "key": "B",
+              "text": "cupboard – sofa"
+            },
+            {
+              "key": "C",
+              "text": "fan – lamp"
+            }
+          ],
+          "answer": "A",
+          "explanation": "wardrobe = tủ quần áo, mirror = gương soi."
+        },
+        {
+          "id": 2,
+          "question": "Chọn từ đúng: 'How many ______ are there on the table?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "cup"
+            },
+            {
+              "key": "B",
+              "text": "cups"
+            },
+            {
+              "key": "C",
+              "text": "a cup"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Sau 'How many' luôn dùng danh từ số nhiều -> 'cups'."
+        },
+        {
+          "id": 3,
+          "question": "Chọn đáp án đúng: '______ there any sofas in your living room?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Is"
+            },
+            {
+              "key": "B",
+              "text": "Am"
+            },
+            {
+              "key": "C",
+              "text": "Are"
+            }
+          ],
+          "answer": "C",
+          "explanation": "'sofas' là số nhiều nên dùng 'Are there any...?'."
+        },
+        {
+          "id": 4,
+          "question": "Chọn động từ phù hợp: 'There ______ one wardrobe in the bedroom.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "is"
+            },
+            {
+              "key": "B",
+              "text": "are"
+            },
+            {
+              "key": "C",
+              "text": "aren't"
+            }
+          ],
+          "answer": "A",
+          "explanation": "'one wardrobe' là số ít -> dùng 'There is'."
+        },
+        {
+          "id": 5,
+          "question": "Trả lời câu hỏi 'Are there any maps in the room?' (Không có):",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, there isn't."
+            },
+            {
+              "key": "B",
+              "text": "No, there aren't."
+            },
+            {
+              "key": "C",
+              "text": "No, it isn't."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Phủ định của 'Are there...?' là 'No, there aren't.'"
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards các đồ vật trong phòng (sofa, fan, door, window, mirror, wardrobe, cup).",
+          "Phút 4–7 (Đếm đồ trong phòng khách): Ba mẹ cùng con đếm xem nhà mình có bao nhiêu cửa sổ, quạt, ghế, cốc và nói `How many fans are there? — There are...`.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy giúp bé lớp 3 luyện Unit 14 bằng trò chơi đếm đồ vật trong phòng (doors, windows, chairs, fans, cups, maps, mirrors). Hỏi bé 'Are there any...?' và 'How many ... are there?'."
+      }
+    },
+    {
+      "id": 15,
+      "slug": "unit-15",
+      "route": "/unit-15",
+      "book": 2,
+      "theme": "Me and My Family",
+      "pages": "30–35",
+      "titleEn": "Do you have any toys?",
+      "titleVi": "Bạn có đồ chơi nào không?",
+      "emoji": "🧸",
+      "color": "pink",
+      "objectives": [
+        "Gọi tên các loại đồ chơi phổ biến của trẻ em.",
+        "Hỏi và trả lời về việc sở hữu đồ chơi với 'Do you have...?' và 'Does he/she have...?'."
+      ],
+      "vocabulary": [
+        {
+          "word": "toy",
+          "ttsWord": "toy",
+          "ipa": "/tɔɪ/",
+          "meaning": "đồ chơi",
+          "example": "Do you have any toys?"
+        },
+        {
+          "word": "doll",
+          "ttsWord": "doll",
+          "ipa": "/dɒl/",
+          "meaning": "búp bê",
+          "example": "Linda has a little doll."
+        },
+        {
+          "word": "teddy bear",
+          "ttsWord": "teddy bear",
+          "ipa": "/ˈtedi beə(r)/",
+          "meaning": "gấu bông",
+          "example": "Do you have a teddy bear?"
+        },
+        {
+          "word": "car / toy car",
+          "ttsWord": "car, toy car",
+          "ipa": "/kɑː(r)/",
+          "meaning": "ô tô đồ chơi",
+          "example": "I have a car."
+        },
+        {
+          "word": "robot",
+          "ttsWord": "robot",
+          "ipa": "/ˈrəʊbɒt/",
+          "meaning": "người máy rô-bốt",
+          "example": "It's my robot."
+        },
+        {
+          "word": "puzzle",
+          "ttsWord": "puzzle",
+          "ipa": "/ˈpʌzl/",
+          "meaning": "trò chơi ghép hình",
+          "example": "Does he have a puzzle?"
+        },
+        {
+          "word": "yo-yo",
+          "ttsWord": "yo-yo",
+          "ipa": "/ˈjəʊjəʊ/",
+          "meaning": "con quay yo-yo",
+          "example": "Linda has a yo-yo."
+        },
+        {
+          "word": "ship",
+          "ttsWord": "ship",
+          "ipa": "/ʃɪp/",
+          "meaning": "tàu thủy",
+          "example": "Do you have a ship?"
+        },
+        {
+          "word": "plane",
+          "ttsWord": "plane",
+          "ipa": "/pleɪn/",
+          "meaning": "máy bay",
+          "example": "She has a plane."
+        },
+        {
+          "word": "kite",
+          "ttsWord": "kite",
+          "ipa": "/kaɪt/",
+          "meaning": "con diều",
+          "example": "Does she have a kite?"
+        },
+        {
+          "word": "have / has",
+          "ttsWord": "have, has",
+          "ipa": "/hæv / hæz/",
+          "meaning": "có (I/you -> have; he/she -> has)",
+          "example": "I have a ball. He has a robot."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Do you have a + [đồ chơi]? — Yes, I do. / No, I don't.",
+          "meaning": "Bạn có ... không? — Có / Không.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Do you have a robot?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, I do."
+            }
+          ]
+        },
+        {
+          "pattern": "Does he/she have a + [đồ chơi]? — Yes, he/she does. / No, he/she doesn't.",
+          "meaning": "Anh/Chị ấy có ... không? — Có / Không.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Does your brother have a puzzle?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, he doesn't."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "pl",
+            "word": "plane",
+            "ipa": "/pleɪn/",
+            "sentence": "She has a plane."
+          },
+          {
+            "sound": "sh",
+            "word": "ship",
+            "ipa": "/ʃɪp/",
+            "sentence": "Do you have a ship?"
+          }
+        ],
+        "tip": "Phân biệt rõ cặp ngữ pháp quan trọng của lớp 3: `I/You have` (hỏi `Do you have...?`) và `He/She has` (hỏi `Does he/she have...?`)."
+      },
+      "chant": {
+        "title": "Chant: Do you have a doll? (Trang 34)",
+        "lines": [
+          "Do you have a doll? — Yes, I do.",
+          "Do you have a car? — No, I don't.",
+          "Does he have a puzzle? — Yes, he does.",
+          "Does she have a teddy bear? — No, she doesn't."
+        ],
+        "ttsText": "Do you have a doll?. Yes, I do.\nDo you have a car?. No, I don't.\nDoes he have a puzzle?. Yes, he does.\nDoes she have a teddy bear?. No, she doesn't."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Trò chơi ghép hình trong tiếng Anh là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "robot"
+            },
+            {
+              "key": "B",
+              "text": "puzzle"
+            },
+            {
+              "key": "C",
+              "text": "yo-yo"
+            }
+          ],
+          "answer": "B",
+          "explanation": "puzzle = trò chơi ghép hình."
+        },
+        {
+          "id": 2,
+          "question": "Chọn từ đúng: 'Mai ______ a teddy bear and a doll.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "have"
+            },
+            {
+              "key": "B",
+              "text": "has"
+            },
+            {
+              "key": "C",
+              "text": "is"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Mai tương ứng 'she' (ngôi thứ 3 số ít) nên dùng 'has'."
+        },
+        {
+          "id": 3,
+          "question": "Trả lời câu hỏi 'Does he have a plane?' (Không có):",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, he don't."
+            },
+            {
+              "key": "B",
+              "text": "No, he doesn't."
+            },
+            {
+              "key": "C",
+              "text": "No, he isn't."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Câu hỏi 'Does he...?' -> phủ định là 'No, he doesn't.'"
+        },
+        {
+          "id": 4,
+          "question": "Từ nào có nghĩa là 'tàu thủy' và 'máy bay'?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ship – plane"
+            },
+            {
+              "key": "B",
+              "text": "car – kite"
+            },
+            {
+              "key": "C",
+              "text": "ball – doll"
+            }
+          ],
+          "answer": "A",
+          "explanation": "ship = tàu thủy, plane = máy bay."
+        },
+        {
+          "id": 5,
+          "question": "Hoàn thành câu: '______ your brother have a robot?'",
+          "options": [
+            {
+              "key": "A",
+              "text": "Do"
+            },
+            {
+              "key": "B",
+              "text": "Is"
+            },
+            {
+              "key": "C",
+              "text": "Does"
+            }
+          ],
+          "answer": "C",
+          "explanation": "'your brother' (= he) đi với trợ động từ 'Does'."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Cho con nghe Flashcards 10 món đồ chơi.",
+          "Phút 4–7: Cùng con mở góc đồ chơi của con, hỏi 'Do you have a car/doll/ball/robot?' và tập thêm 2 câu hỏi về anh/chị/em hoặc bạn thân bằng 'Does he/she have...?'.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy hỏi thăm bé lớp 3 về các món đồ chơi bé có theo Unit 15 (doll, teddy bear, car, robot, ball, puzzle, yo-yo, ship, plane, kite). Luyện cả 'Do you have...?' và 'Does your friend have...?'."
+      }
+    },
+    {
+      "id": 16,
+      "slug": "unit-16",
+      "route": "/unit-16",
+      "book": 2,
+      "theme": "Me and the World Around",
+      "pages": "40–45",
+      "titleEn": "Do you have any pets?",
+      "titleVi": "Bạn có thú cưng nào không?",
+      "emoji": "🐶",
+      "color": "emerald",
+      "objectives": [
+        "Gọi tên các loài thú cưng quen thuộc và hỏi đáp về việc nuôi thú cưng.",
+        "Mô tả vị trí của thú cưng bằng giới từ (next to, in front of, behind, under)."
+      ],
+      "vocabulary": [
+        {
+          "word": "pet",
+          "ttsWord": "pet",
+          "ipa": "/pet/",
+          "meaning": "thú cưng / vật nuôi",
+          "example": "Do you have any pets?"
+        },
+        {
+          "word": "dog",
+          "ttsWord": "dog",
+          "ipa": "/dɒɡ/",
+          "meaning": "con chó",
+          "example": "I have two dogs."
+        },
+        {
+          "word": "cat",
+          "ttsWord": "cat",
+          "ipa": "/kæt/",
+          "meaning": "con mèo",
+          "example": "Where are the cats?"
+        },
+        {
+          "word": "goldfish",
+          "ttsWord": "goldfish",
+          "ipa": "/ˈɡəʊldfɪʃ/",
+          "meaning": "con cá vàng (số nhiều vẫn là goldfish)",
+          "example": "I have two goldfish."
+        },
+        {
+          "word": "parrot",
+          "ttsWord": "parrot",
+          "ipa": "/ˈpærət/",
+          "meaning": "con vẹt",
+          "example": "My parrot is in the garden."
+        },
+        {
+          "word": "rabbit",
+          "ttsWord": "rabbit",
+          "ipa": "/ˈræbɪt/",
+          "meaning": "con thỏ",
+          "example": "I have a rabbit."
+        },
+        {
+          "word": "fish tank / cage",
+          "ttsWord": "fish tank, cage",
+          "ipa": "/fɪʃ tæŋk / keɪdʒ/",
+          "meaning": "bể cá / cái lồng",
+          "example": "They are in the fish tank."
+        },
+        {
+          "word": "flower pot",
+          "ttsWord": "flower pot",
+          "ipa": "/ˈflaʊə pɒt/",
+          "meaning": "chậu hoa",
+          "example": "They're next to the flower pot."
+        },
+        {
+          "word": "next to",
+          "ttsWord": "next to",
+          "ipa": "/ˈnekst tuː/",
+          "meaning": "bên cạnh",
+          "example": "The cats are next to the flower pot."
+        },
+        {
+          "word": "in front of",
+          "ttsWord": "in front of",
+          "ipa": "/ɪn frʌnt əv/",
+          "meaning": "ở đằng trước",
+          "example": "They're in front of the fish tank."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Do you have any + [thú cưng số nhiều]? — Yes, I do. / No, I don't.",
+          "meaning": "Bạn có nuôi con ... nào không?",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Do you have any cats?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, I do. I have two cats."
+            }
+          ]
+        },
+        {
+          "pattern": "Where are the + [thú cưng]? — They're + [vị trí].",
+          "meaning": "Những con ... ở đâu? — Chúng ở...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Where are the cats?"
+            },
+            {
+              "speaker": "B",
+              "text": "They're under the table."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "d",
+            "word": "dog",
+            "ipa": "/dɒɡ/",
+            "sentence": "Where is your dog?"
+          },
+          {
+            "sound": "p",
+            "word": "parrot",
+            "ipa": "/ˈpærət/",
+            "sentence": "My parrot is in the garden."
+          }
+        ],
+        "tip": "Lưu ý đặc biệt trong SGK trang 40: `a goldfish` -> `two goldfish` (từ `goldfish` KHÔNG thêm `-s/-es` ở số nhiều)."
+      },
+      "chant": {
+        "title": "Song: Do you have any pets? (Trang 43)",
+        "lines": [
+          "Do you have any pets? — Yes, I do.",
+          "I have a rabbit and its name is Boo.",
+          "I have a goldfish and its name is Blue.",
+          "I have a parrot and its name is Sue."
+        ],
+        "ttsText": "Do you have any pets?. Yes, I do.\nI have a rabbit and its name is Boo.\nI have a goldfish and its name is Blue.\nI have a parrot and its name is Sue."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Cách viết số nhiều đúng của 'con cá vàng' (2 con) là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "two goldfishs"
+            },
+            {
+              "key": "B",
+              "text": "two goldfish"
+            },
+            {
+              "key": "C",
+              "text": "two goldfishes"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK trang 40: a goldfish -> two goldfish."
+        },
+        {
+          "id": 2,
+          "question": "Cụm từ 'in front of' và 'next to' có nghĩa là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "ở trước – bên cạnh"
+            },
+            {
+              "key": "B",
+              "text": "ở sau – ở dưới"
+            },
+            {
+              "key": "C",
+              "text": "ở trên – ở trong"
+            }
+          ],
+          "answer": "A",
+          "explanation": "in front of = ở đằng trước, next to = bên cạnh."
+        },
+        {
+          "id": 3,
+          "question": "Con vẹt và con thỏ trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "dog – cat"
+            },
+            {
+              "key": "B",
+              "text": "parrot – rabbit"
+            },
+            {
+              "key": "C",
+              "text": "goldfish – parrot"
+            }
+          ],
+          "answer": "B",
+          "explanation": "parrot = con vẹt, rabbit = con thỏ."
+        },
+        {
+          "id": 4,
+          "question": "Chọn câu trả lời đúng cho 'Where are the dogs?':",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's in the yard."
+            },
+            {
+              "key": "B",
+              "text": "They're in the yard."
+            },
+            {
+              "key": "C",
+              "text": "Yes, I do."
+            }
+          ],
+          "answer": "B",
+          "explanation": "'dogs' là số nhiều nên dùng 'They're...'."
+        },
+        {
+          "id": 5,
+          "question": "Cá vàng thường sống ở đâu? 'They are in the ______.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "cage"
+            },
+            {
+              "key": "B",
+              "text": "fish tank"
+            },
+            {
+              "key": "C",
+              "text": "flower pot"
+            }
+          ],
+          "answer": "B",
+          "explanation": "fish tank = bể cá; cage = lồng (chim/vẹt)."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards 5 loài thú cưng và nhắc mẹo nhớ `two goldfish` (không thêm s).",
+          "Phút 4–7: Hỏi con về vật nuôi nhà mình hoặc nhà hàng xóm ('Do you have any dogs/cats?'), kết hợp đố vị trí bằng `next to` và `in front of`.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy nói chuyện với bé lớp 3 về thú cưng theo Unit 16 (dog, cat, goldfish, parrot, rabbit + next to, in front of, behind, under). Hỏi bé có thích nuôi thú cưng nào không và chơi đố vị trí mèo/chó."
+      }
+    },
+    {
+      "id": 17,
+      "slug": "unit-17",
+      "route": "/unit-17",
+      "book": 2,
+      "theme": "Me and the World Around",
+      "pages": "46–51",
+      "titleEn": "What toys do you like?",
+      "titleVi": "Bạn thích những đồ chơi nào?",
+      "emoji": "🪁",
+      "color": "orange",
+      "objectives": [
+        "Hỏi và trả lời về loại đồ chơi hoặc thú cưng yêu thích.",
+        "Hỏi và trả lời số lượng đồ chơi/thú cưng mình có ('How many ... do you have?')."
+      ],
+      "vocabulary": [
+        {
+          "word": "truck",
+          "ttsWord": "truck",
+          "ipa": "/trʌk/",
+          "meaning": "xe tải đồ chơi",
+          "example": "I like trucks."
+        },
+        {
+          "word": "ship",
+          "ttsWord": "ship",
+          "ipa": "/ʃɪp/",
+          "meaning": "tàu thủy",
+          "example": "I like ships."
+        },
+        {
+          "word": "kite",
+          "ttsWord": "kite",
+          "ipa": "/kaɪt/",
+          "meaning": "con diều",
+          "example": "Linda likes kites."
+        },
+        {
+          "word": "plane",
+          "ttsWord": "plane",
+          "ipa": "/pleɪn/",
+          "meaning": "máy bay",
+          "example": "I like planes."
+        },
+        {
+          "word": "playroom",
+          "ttsWord": "playroom",
+          "ipa": "/ˈpleɪruːm/",
+          "meaning": "phòng vui chơi",
+          "example": "The children are in the playroom."
+        },
+        {
+          "word": "keep",
+          "ttsWord": "keep",
+          "ipa": "/kiːp/",
+          "meaning": "cất giữ, để",
+          "example": "Where do you keep your toys?"
+        },
+        {
+          "word": "different",
+          "ttsWord": "different",
+          "ipa": "/ˈdɪfrənt/",
+          "meaning": "khác nhau",
+          "example": "They have different pets."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "What toys do you like? — I like + [đồ chơi số nhiều].",
+          "meaning": "Bạn thích đồ chơi nào? — Mình thích...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What toys do you like?"
+            },
+            {
+              "speaker": "B",
+              "text": "I like ships."
+            }
+          ]
+        },
+        {
+          "pattern": "How many + [đồ vật/thú cưng số nhiều] + do you have? — I have + [số lượng].",
+          "meaning": "Bạn có bao nhiêu...? — Mình có...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "How many parrots do you have?"
+            },
+            {
+              "speaker": "B",
+              "text": "I have five."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "i-e",
+            "word": "kite",
+            "ipa": "/kaɪt/",
+            "sentence": "This is my kite."
+          },
+          {
+            "sound": "i",
+            "word": "ship",
+            "ipa": "/ʃɪp/",
+            "sentence": "I like ships."
+          }
+        ],
+        "tip": "Phân biệt rõ nguyên âm đôi /aɪ/ trong `kite` (chữ i-e) và nguyên âm ngắn /ɪ/ trong `ship`; nhớ thêm `-s` sau `I like...` (VD: `I like trucks`)."
+      },
+      "chant": {
+        "title": "Chant: Do you like toys? (Trang 50)",
+        "lines": [
+          "What toys do you like? — I like ships.",
+          "How many ships do you have? — I have four.",
+          "What pets do you like? — I like cats.",
+          "How many cats do you have? — I have two."
+        ],
+        "ttsText": "What toys do you like?. I like ships.\nHow many ships do you have?. I have four.\nWhat pets do you like?. I like cats.\nHow many cats do you have?. I have two."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Khi nói thích một loại đồ chơi nói chung, cách viết nào đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "I like truck."
+            },
+            {
+              "key": "B",
+              "text": "I like trucks."
+            },
+            {
+              "key": "C",
+              "text": "I likes trucks."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Nói thích chung một loại vật dùng số nhiều: 'I like trucks.'"
+        },
+        {
+          "id": 2,
+          "question": "Hỏi bạn có bao nhiêu con mèo, bé dùng câu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How old are your cats?"
+            },
+            {
+              "key": "B",
+              "text": "How many cats do you have?"
+            },
+            {
+              "key": "C",
+              "text": "What colour are your cats?"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Mẫu câu hỏi số lượng sở hữu: 'How many + danh từ số nhiều + do you have?'."
+        },
+        {
+          "id": 3,
+          "question": "Từ 'truck' có nghĩa là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "tàu thủy"
+            },
+            {
+              "key": "B",
+              "text": "máy bay"
+            },
+            {
+              "key": "C",
+              "text": "xe tải"
+            }
+          ],
+          "answer": "C",
+          "explanation": "truck = xe tải đồ chơi."
+        },
+        {
+          "id": 4,
+          "question": "Điền từ đúng: 'Nam ______ two dogs and three parrots.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "have"
+            },
+            {
+              "key": "B",
+              "text": "has"
+            },
+            {
+              "key": "C",
+              "text": "like"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Chủ ngữ số ít 'Nam' đi với 'has'."
+        },
+        {
+          "id": 5,
+          "question": "Cặp từ có âm 'i-e' /aɪ/ và âm 'i' /ɪ/ trong Unit 17 là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "kite – ship"
+            },
+            {
+              "key": "B",
+              "text": "truck – plane"
+            },
+            {
+              "key": "C",
+              "text": "dog – cat"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Phonics Unit 17: i-e (kite), i (ship)."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards phân biệt âm `kite` và `ship` cùng từ mới `truck`, `playroom`.",
+          "Phút 4–7: Hỏi con 'What toys do you like?' và đếm xem con có bao nhiêu món đồ chơi đó bằng 'How many ... do you have?'.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy luyện Unit 17 với bé lớp 3 bằng 2 câu hỏi chính: 'What toys/pets do you like?' và 'How many ... do you have?'. Nhắc bé nhẹ nhàng nếu quên âm -s ở cuối từ số nhiều."
+      }
+    },
+    {
+      "id": 18,
+      "slug": "unit-18",
+      "route": "/unit-18",
+      "book": 2,
+      "theme": "Me and the World Around",
+      "pages": "52–57",
+      "titleEn": "What are you doing?",
+      "titleVi": "Bạn đang làm gì vậy?",
+      "emoji": "🎵",
+      "color": "violet",
+      "objectives": [
+        "Hỏi và trả lời về hoạt động mình đang làm ngay lúc nói (I'm + V-ing).",
+        "Hỏi và trả lời về hoạt động người khác đang làm (He's/She's + V-ing)."
+      ],
+      "vocabulary": [
+        {
+          "word": "read → reading",
+          "ttsWord": "read, reading",
+          "ipa": "/ˈriːdɪŋ/",
+          "meaning": "đang đọc sách",
+          "example": "I'm reading."
+        },
+        {
+          "word": "cook → cooking",
+          "ttsWord": "cook, cooking",
+          "ipa": "/ˈkʊkɪŋ/",
+          "meaning": "đang nấu ăn",
+          "example": "She's cooking."
+        },
+        {
+          "word": "listen to music",
+          "ttsWord": "listen to music",
+          "ipa": "/ˈlɪsn tə ˈmjuːzɪk/",
+          "meaning": "nghe nhạc",
+          "example": "He's listening to music."
+        },
+        {
+          "word": "clean the floor",
+          "ttsWord": "clean the floor",
+          "ipa": "/kliːn ðə flɔː(r)/",
+          "meaning": "lau nhà / quét sàn",
+          "example": "I'm cleaning the floor."
+        },
+        {
+          "word": "do homework",
+          "ttsWord": "do homework",
+          "ipa": "/duː ˈhəʊmwɜːk/",
+          "meaning": "làm bài tập về nhà",
+          "example": "He's doing his homework."
+        },
+        {
+          "word": "sing → singing",
+          "ttsWord": "sing, singing",
+          "ipa": "/ˈsɪŋɪŋ/",
+          "meaning": "đang hát",
+          "example": "She's singing."
+        },
+        {
+          "word": "draw a picture",
+          "ttsWord": "draw a picture",
+          "ipa": "/drɔː ə ˈpɪktʃə(r)/",
+          "meaning": "vẽ tranh",
+          "example": "She's drawing a picture."
+        },
+        {
+          "word": "play the piano",
+          "ttsWord": "play the piano",
+          "ipa": "/pleɪ ðə piˈænəʊ/",
+          "meaning": "chơi đàn piano",
+          "example": "My mother is playing the piano."
+        },
+        {
+          "word": "watch TV",
+          "ttsWord": "watch TV",
+          "ipa": "/wɒtʃ ˌtiːˈviː/",
+          "meaning": "xem tivi",
+          "example": "My father is watching TV."
+        },
+        {
+          "word": "dance → dancing",
+          "ttsWord": "dance, dancing",
+          "ipa": "/ˈdɑːnsɪŋ/",
+          "meaning": "đang nhảy múa",
+          "example": "They're dancing."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "What are you doing? — I'm + [động từ thêm -ing].",
+          "meaning": "Bạn đang làm gì vậy? — Mình đang...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What are you doing?"
+            },
+            {
+              "speaker": "B",
+              "text": "I'm reading."
+            }
+          ]
+        },
+        {
+          "pattern": "What's he/she doing? — He's/She's + [động từ thêm -ing].",
+          "meaning": "Anh/Chị ấy đang làm gì? — Anh/Chị ấy đang...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What's Peter doing?"
+            },
+            {
+              "speaker": "B",
+              "text": "He's doing his homework."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "ea",
+            "word": "reading",
+            "ipa": "/ˈriːdɪŋ/",
+            "sentence": "He's reading."
+          },
+          {
+            "sound": "aw",
+            "word": "drawing",
+            "ipa": "/ˈdrɔːɪŋ/",
+            "sentence": "She's drawing a picture."
+          }
+        ],
+        "tip": "Nhắc bé khi miêu tả việc ĐANG làm phải có đủ cả `am/is/are` và đuôi `-ing` (VD: `I'm reading`, không nói thiếu thành `I reading`)."
+      },
+      "chant": {
+        "title": "Chant: What are you doing? (Trang 56)",
+        "lines": [
+          "What are you doing? — I'm drawing.",
+          "What is he doing? — He's reading.",
+          "What is she doing? — She's singing.",
+          "What are they doing? — They're dancing."
+        ],
+        "ttsText": "What are you doing?. I'm drawing.\nWhat is he doing?. He's reading.\nWhat is she doing?. She's singing.\nWhat are they doing?. They're dancing."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Hoàn thành câu: 'What are you doing? — I'm ______.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "cook"
+            },
+            {
+              "key": "B",
+              "text": "cooking"
+            },
+            {
+              "key": "C",
+              "text": "cooks"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trả lời cho 'What are you doing?' phải dùng động từ thêm '-ing'."
+        },
+        {
+          "id": 2,
+          "question": "Cụm từ 'lau sàn nhà' trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "clean the floor"
+            },
+            {
+              "key": "B",
+              "text": "watch TV"
+            },
+            {
+              "key": "C",
+              "text": "listen to music"
+            }
+          ],
+          "answer": "A",
+          "explanation": "clean the floor = lau sàn nhà."
+        },
+        {
+          "id": 3,
+          "question": "Chọn câu đúng miêu tả bố đang xem TV:",
+          "options": [
+            {
+              "key": "A",
+              "text": "My father are watching TV."
+            },
+            {
+              "key": "B",
+              "text": "My father is watching TV."
+            },
+            {
+              "key": "C",
+              "text": "My father watching TV."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Chủ ngữ số ít 'My father' đi với 'is' + V-ing."
+        },
+        {
+          "id": 4,
+          "question": "Khi hỏi bạn Peter đang làm gì, bé dùng câu:",
+          "options": [
+            {
+              "key": "A",
+              "text": "What's he doing?"
+            },
+            {
+              "key": "B",
+              "text": "What's she doing?"
+            },
+            {
+              "key": "C",
+              "text": "What are you doing?"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Peter là bạn nam nên dùng 'he' -> 'What's he doing?'."
+        },
+        {
+          "id": 5,
+          "question": "Cụm từ 'drawing a picture' nghĩa là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "nghe nhạc"
+            },
+            {
+              "key": "B",
+              "text": "chơi đàn piano"
+            },
+            {
+              "key": "C",
+              "text": "đang vẽ một bức tranh"
+            }
+          ],
+          "answer": "C",
+          "explanation": "draw a picture = vẽ một bức tranh."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards các hoạt động quen thuộc trong gia đình.",
+          "Phút 4–7 (Đoán hành động câm): Ba mẹ làm động tác giả vờ nấu ăn, đọc sách, lau nhà, vẽ tranh, xem TV và hỏi 'What am I doing?' (hoặc chỉ người nhà hỏi 'What's Dad/Mum doing?') để con đoán bằng câu đầy đủ.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò đoán hành động trong nhà với bé lớp 3 theo Unit 18 (reading, cooking, watching TV, singing, drawing, playing the piano, listening to music, cleaning the floor). Hỏi 'What are you doing?' và 'What is your mother/father doing?'."
+      }
+    },
+    {
+      "id": 19,
+      "slug": "unit-19",
+      "route": "/unit-19",
+      "book": 2,
+      "theme": "Me and the World Around",
+      "pages": "58–63",
+      "titleEn": "They're in the park",
+      "titleVi": "Họ đang ở trong công viên",
+      "emoji": "☀️",
+      "color": "cyan",
+      "objectives": [
+        "Hỏi và nói về các hoạt động ngoài trời đang diễn ra của nhiều người ('What are they doing?').",
+        "Hỏi và miêu tả các kiểu thời tiết ('What's the weather like?')."
+      ],
+      "vocabulary": [
+        {
+          "word": "park",
+          "ttsWord": "park",
+          "ipa": "/pɑːk/",
+          "meaning": "công viên",
+          "example": "They're in the park."
+        },
+        {
+          "word": "cycle → cycling",
+          "ttsWord": "cycle, cycling",
+          "ipa": "/ˈsaɪklɪŋ/",
+          "meaning": "đang đạp xe",
+          "example": "They're cycling."
+        },
+        {
+          "word": "skate → skating",
+          "ttsWord": "skate, skating",
+          "ipa": "/ˈskeɪtɪŋ/",
+          "meaning": "đang trượt pa-tanh",
+          "example": "They're skating."
+        },
+        {
+          "word": "skip → skipping",
+          "ttsWord": "skip, skipping",
+          "ipa": "/ˈskɪpɪŋ/",
+          "meaning": "đang nhảy dây",
+          "example": "Some of the girls are skipping."
+        },
+        {
+          "word": "fly kites → flying kites",
+          "ttsWord": "fly kites, flying kites",
+          "ipa": "/ˈflaɪɪŋ kaɪts/",
+          "meaning": "đang thả diều",
+          "example": "Nam and Quan are flying kites."
+        },
+        {
+          "word": "weather",
+          "ttsWord": "weather",
+          "ipa": "/ˈweðə(r)/",
+          "meaning": "thời tiết",
+          "example": "What's the weather like?"
+        },
+        {
+          "word": "sunny",
+          "ttsWord": "sunny",
+          "ipa": "/ˈsʌni/",
+          "meaning": "trời nắng",
+          "example": "It's sunny."
+        },
+        {
+          "word": "rainy",
+          "ttsWord": "rainy",
+          "ipa": "/ˈreɪni/",
+          "meaning": "trời mưa",
+          "example": "It's rainy today."
+        },
+        {
+          "word": "cloudy",
+          "ttsWord": "cloudy",
+          "ipa": "/ˈklaʊdi/",
+          "meaning": "trời nhiều mây",
+          "example": "It's cloudy."
+        },
+        {
+          "word": "windy",
+          "ttsWord": "windy",
+          "ipa": "/ˈwɪndi/",
+          "meaning": "trời có gió",
+          "example": "It's sunny and windy."
+        },
+        {
+          "word": "stormy / snowy",
+          "ttsWord": "stormy, snowy",
+          "ipa": "/ˈstɔːmi / ˈsnəʊi/",
+          "meaning": "trời bão / trời có tuyết",
+          "example": "It's stormy."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "What are they doing? — They're + [V-ing].",
+          "meaning": "Họ đang làm gì? — Họ đang...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What are they doing?"
+            },
+            {
+              "speaker": "B",
+              "text": "They're flying kites."
+            }
+          ]
+        },
+        {
+          "pattern": "What's the weather like (in + [nơi])? — It's + [thời tiết].",
+          "meaning": "Thời tiết (ở...) thế nào? — Trời...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "What's the weather like in Ho Chi Minh City?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's sunny."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "ai",
+            "word": "rainy",
+            "ipa": "/ˈreɪni/",
+            "sentence": "It's rainy today."
+          },
+          {
+            "sound": "a-e",
+            "word": "skate",
+            "ipa": "/skeɪt/",
+            "sentence": "I often skate in the park."
+          }
+        ],
+        "tip": "Lưu ý quy tắc chính tả trong SGK trang 58: `cycle + ing = cycling` (bỏ e), `skip + ing = skipping` (gấp đôi chữ p)."
+      },
+      "chant": {
+        "title": "Song: The weather song (Trang 61)",
+        "lines": [
+          "What is the weather like? What is the weather like?",
+          "It is sunny and windy in my hometown.",
+          "What is the weather like? What is the weather like?",
+          "It is cloudy and rainy in my hometown."
+        ],
+        "ttsText": "What is the weather like? What is the weather like?\nIt is sunny and windy in my hometown.\nWhat is the weather like? What is the weather like?\nIt is cloudy and rainy in my hometown."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Câu hỏi về thời tiết trong tiếng Anh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "What's the weather like?"
+            },
+            {
+              "key": "B",
+              "text": "What are they doing?"
+            },
+            {
+              "key": "C",
+              "text": "Where are you?"
+            }
+          ],
+          "answer": "A",
+          "explanation": "'What's the weather like?' = Thời tiết hôm nay thế nào?"
+        },
+        {
+          "id": 2,
+          "question": "Cách viết đúng của 'cycle + ing' và 'skip + ing' là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "cycleing – skiping"
+            },
+            {
+              "key": "B",
+              "text": "cycling – skipping"
+            },
+            {
+              "key": "C",
+              "text": "cycling – skiping"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Trong SGK trang 58: cycling (bỏ e), skipping (gấp đôi p)."
+        },
+        {
+          "id": 3,
+          "question": "Các từ 'sunny, rainy, windy' lần lượt nghĩa là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "nắng – mưa – gió"
+            },
+            {
+              "key": "B",
+              "text": "mây – tuyết – bão"
+            },
+            {
+              "key": "C",
+              "text": "nắng – bão – mây"
+            }
+          ],
+          "answer": "A",
+          "explanation": "sunny = nắng, rainy = mưa, windy = gió."
+        },
+        {
+          "id": 4,
+          "question": "Trả lời câu hỏi 'What are Nam and Quan doing?':",
+          "options": [
+            {
+              "key": "A",
+              "text": "He's flying kites."
+            },
+            {
+              "key": "B",
+              "text": "They're flying kites."
+            },
+            {
+              "key": "C",
+              "text": "I'm flying kites."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Nam và Quân là 2 người -> dùng 'They're...'."
+        },
+        {
+          "id": 5,
+          "question": "Hai từ nào trong Unit 19 đều chứa âm /eɪ/?",
+          "options": [
+            {
+              "key": "A",
+              "text": "rainy – skate"
+            },
+            {
+              "key": "B",
+              "text": "sunny – park"
+            },
+            {
+              "key": "C",
+              "text": "windy – skip"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Phonics Unit 19: ai (rainy), a-e (skate)."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Nghe Flashcards 6 kiểu thời tiết và 4 hoạt động ở công viên.",
+          "Phút 4–7: Cùng con nhìn ra ngoài cửa sổ, hỏi 'What's the weather like today?' để con tả thời tiết thực tế ở Vĩnh Long hôm nay.",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy đóng vai biên tập viên dự báo thời tiết nhí nói chuyện với bé lớp 3 theo Unit 19 (sunny, rainy, cloudy, windy, stormy, snowy + cycling, skating, skipping, flying kites). Hỏi bé thời tiết hôm nay và hoạt động trong công viên."
+      }
+    },
+    {
+      "id": 20,
+      "slug": "unit-20",
+      "route": "/unit-20",
+      "book": 2,
+      "theme": "Me and the World Around",
+      "pages": "64–69",
+      "titleEn": "Where's Sa Pa?",
+      "titleVi": "Sa Pa ở đâu?",
+      "emoji": "🗺️",
+      "color": "teal",
+      "objectives": [
+        "Hỏi và trả lời vị trí các địa danh nổi tiếng ở ba miền Việt Nam (north, central, south).",
+        "Hỏi và trả lời về khoảng cách gần hay xa giữa các địa điểm (near / far from)."
+      ],
+      "vocabulary": [
+        {
+          "word": "north Viet Nam",
+          "ttsWord": "north Viet Nam",
+          "ipa": "/nɔːθ/",
+          "meaning": "miền Bắc Việt Nam",
+          "example": "Sa Pa is in north Viet Nam."
+        },
+        {
+          "word": "central Viet Nam",
+          "ttsWord": "central Viet Nam",
+          "ipa": "/ˈsentrəl/",
+          "meaning": "miền Trung Việt Nam",
+          "example": "Hue is in central Viet Nam."
+        },
+        {
+          "word": "south Viet Nam",
+          "ttsWord": "south Viet Nam",
+          "ipa": "/saʊθ/",
+          "meaning": "miền Nam Việt Nam",
+          "example": "Ho Chi Minh City is in south Viet Nam."
+        },
+        {
+          "word": "near",
+          "ttsWord": "near",
+          "ipa": "/nɪə(r)/",
+          "meaning": "ở gần",
+          "example": "Is Hai Duong near Ha Noi?"
+        },
+        {
+          "word": "far / far from",
+          "ttsWord": "far, far from",
+          "ipa": "/fɑː frɒm/",
+          "meaning": "ở xa / xa khỏi",
+          "example": "It's far from Ha Noi."
+        },
+        {
+          "word": "Ha Long Bay",
+          "ttsWord": "Ha Long Bay",
+          "ipa": "/hɑː lɒŋ beɪ/",
+          "meaning": "Vịnh Hạ Long",
+          "example": "This is Ha Long Bay."
+        },
+        {
+          "word": "city",
+          "ttsWord": "city",
+          "ipa": "/ˈsɪti/",
+          "meaning": "thành phố",
+          "example": "Ho Chi Minh City is in south Viet Nam."
+        },
+        {
+          "word": "mountain",
+          "ttsWord": "mountain",
+          "ipa": "/ˈmaʊntən/",
+          "meaning": "ngọn núi",
+          "example": "There are a lot of mountains in Sa Pa."
+        },
+        {
+          "word": "temple / theatre",
+          "ttsWord": "temple, theatre",
+          "ipa": "/ˈtempl / ˈθɪətə(r)/",
+          "meaning": "đền thờ / nhà hát",
+          "example": "Ngoc Son Temple is near the theatre."
+        }
+      ],
+      "sentencePatterns": [
+        {
+          "pattern": "Where's + [địa danh]? — It's in north/central/south Viet Nam.",
+          "meaning": "... ở đâu? — Nó ở miền Bắc/Trung/Nam Việt Nam.",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Where's Sa Pa?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's in north Viet Nam."
+            }
+          ]
+        },
+        {
+          "pattern": "Is + [nơi A] + near + [nơi B]? — Yes, it is. / No, it isn't. It's far from + [nơi B].",
+          "meaning": "... có gần ... không? — Có / Không, nó xa...",
+          "dialogue": [
+            {
+              "speaker": "A",
+              "text": "Is Ha Long Bay near Ha Noi?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, it isn't. It's far from Ha Noi."
+            }
+          ]
+        }
+      ],
+      "phonics": {
+        "items": [
+          {
+            "sound": "ar",
+            "word": "far",
+            "ipa": "/fɑː(r)/",
+            "sentence": "Can Tho is far from Ho Chi Minh City."
+          },
+          {
+            "sound": "or",
+            "word": "north",
+            "ipa": "/nɔːθ/",
+            "sentence": "Sa Pa is in north Viet Nam."
+          }
+        ],
+        "tip": "Nhắc bé đọc đúng âm cuối /θ/ (đặt nhẹ lưỡi giữa răng) của cả `north` và `south`, và nhớ cụm `far from` luôn đi với giới từ `from`."
+      },
+      "chant": {
+        "title": "Chant: Where's Ba Vi? (Trang 68)",
+        "lines": [
+          "Where's Ba Vi? — It's in north Viet Nam. Is it near Ha Noi? — Yes, it is.",
+          "Where's Da Nang? — It's in central Viet Nam. Is it near Hue? — Yes, it is.",
+          "Where's Can Tho? — It's in south Viet Nam. Is it near Ho Chi Minh City? — No, it isn't."
+        ],
+        "ttsText": "Where's Ba Vi?. It's in north Viet Nam. Is it near Ha Noi?. Yes, it is.\nWhere's Da Nang?. It's in central Viet Nam. Is it near Hue?. Yes, it is.\nWhere's Can Tho?. It's in south Viet Nam. Is it near Ho Chi Minh City?. No, it isn't."
+      },
+      "quiz": [
+        {
+          "id": 1,
+          "question": "Huế và Đà Nẵng nằm ở miền nào của Việt Nam?",
+          "options": [
+            {
+              "key": "A",
+              "text": "north Viet Nam"
+            },
+            {
+              "key": "B",
+              "text": "central Viet Nam"
+            },
+            {
+              "key": "C",
+              "text": "south Viet Nam"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Hue, Da Nang ở miền Trung = 'central Viet Nam'."
+        },
+        {
+          "id": 2,
+          "question": "Thành phố Hồ Chí Minh và Cần Thơ nằm ở:",
+          "options": [
+            {
+              "key": "A",
+              "text": "south Viet Nam"
+            },
+            {
+              "key": "B",
+              "text": "north Viet Nam"
+            },
+            {
+              "key": "C",
+              "text": "central Viet Nam"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Miền Nam = 'south Viet Nam'."
+        },
+        {
+          "id": 3,
+          "question": "Từ trái nghĩa với 'near' (gần) là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "central"
+            },
+            {
+              "key": "B",
+              "text": "bay"
+            },
+            {
+              "key": "C",
+              "text": "far"
+            }
+          ],
+          "answer": "C",
+          "explanation": "near (gần) >< far (xa)."
+        },
+        {
+          "id": 4,
+          "question": "Hoàn thành câu: 'Sa Pa is very far ______ Ha Noi.'",
+          "options": [
+            {
+              "key": "A",
+              "text": "in"
+            },
+            {
+              "key": "B",
+              "text": "from"
+            },
+            {
+              "key": "C",
+              "text": "on"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Cấu trúc chuẩn trong SGK: 'far from + địa danh'."
+        },
+        {
+          "id": 5,
+          "question": "Hai từ trọng tâm Phonics của Unit 20 là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "far – north"
+            },
+            {
+              "key": "B",
+              "text": "rainy – skate"
+            },
+            {
+              "key": "C",
+              "text": "kite – ship"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Phonics Unit 20: ar (far), or (north)."
+        }
+      ],
+      "parentGuide": {
+        "steps": [
+          "Phút 1–3: Mở bản đồ Việt Nam (trên web hoặc điện thoại) chỉ cho con 3 miền `north`, `central`, `south`.",
+          "Phút 4–7: Hỏi con vị trí quê mình (Vĩnh Long / Cần Thơ / TP.HCM) nằm ở miền nào (`south Viet Nam`), có gần TP.HCM hay xa Hà Nội không (`far from Ha Noi`).",
+          "Phút 8–10: Làm 5 câu Mini-Quiz."
+        ],
+        "aiPrompt": "Hãy chơi trò 'Du lịch Việt Nam' với bé lớp 3 theo Unit 20 (Ha Noi, Sa Pa, Ha Long Bay, Hue, Da Nang, Ho Chi Minh City, Can Tho + north/central/south Viet Nam, near/far from). Đố bé đoán từng địa danh ở miền nào."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "slug": "review-1",
+      "route": "/review-1",
+      "title": "Tổng ôn Units 1 – 5",
+      "book": 1,
+      "emoji": "🐱",
+      "units": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "textbookInfo": "Tập 1, Trang 36–39",
+      "story": "Cat and Mouse 1 (Chit the Mouse, Miu the Cat, Mimi, Maurice & Doris)",
+      "focus": "Tổng hợp giao tiếp chào hỏi, giới thiệu bản thân/bạn bè, đánh vần tên, hỏi tuổi (1–10) và xác nhận số ít/số nhiều (`Is that...?` / `Are they...?`).",
+      "checklist": [
+        {
+          "label": "Chào và hỏi thăm sức khỏe",
+          "detail": "Hello/Hi. I'm... / How are you?",
+          "phrases": [
+            "Hello/Hi. I'm...",
+            "How are you?"
+          ]
+        },
+        {
+          "label": "Hỏi tên và đánh vần",
+          "detail": "What's your name? / How do you spell your name?",
+          "phrases": [
+            "What's your name?",
+            "How do you spell your name?"
+          ]
+        },
+        {
+          "label": "Giới thiệu bạn & hỏi tuổi",
+          "detail": "This is... / Who's that? / How old are you?",
+          "phrases": [
+            "This is...",
+            "Who's that?",
+            "How old are you?"
+          ]
+        },
+        {
+          "label": "Hỏi nhóm bạn",
+          "detail": "Are they your friends? — Yes, they are / No, they aren't.",
+          "phrases": [
+            "Are they your friends? — Yes, they are / No, they aren't."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "review-2",
+      "route": "/review-2",
+      "title": "Tổng ôn Units 6 – 10",
+      "book": 1,
+      "emoji": "🎒",
+      "units": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "textbookInfo": "Tập 1, Trang 70–73",
+      "story": "Cat and Mouse 2 (Thăm nhà Maurice và chơi trốn tìm hide-and-seek)",
+      "focus": "Tổng hợp mệnh lệnh lớp học & xin phép (`May I...?`), cơ sở vật chất trường học, đồ dùng học tập số ít/số nhiều, màu sắc và trò chơi giờ ra chơi.",
+      "checklist": [
+        {
+          "label": "Mệnh lệnh & xin phép",
+          "detail": "Stand up / Sit down / Open your book / May I come in/go out?",
+          "phrases": [
+            "Stand up / Sit down / Open your book",
+            "May I come in/go out?"
+          ]
+        },
+        {
+          "label": "Trường học",
+          "detail": "That's the library/gym/playground. / Is your school big?",
+          "phrases": [
+            "That's the library/gym/playground.",
+            "Is your school big?"
+          ]
+        },
+        {
+          "label": "Đồ dùng & màu sắc",
+          "detail": "This/That is..., These/Those are... / What colour is it / are they?",
+          "phrases": [
+            "This/That is...",
+            "These/Those are...",
+            "What colour is it / are they?"
+          ]
+        },
+        {
+          "label": "Giờ ra chơi",
+          "detail": "What do you do at break time? / Do you like...?",
+          "phrases": [
+            "What do you do at break time?",
+            "Do you like...?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "review-3",
+      "route": "/review-3",
+      "title": "Tổng ôn Units 11 – 15",
+      "book": 2,
+      "emoji": "🏠",
+      "units": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "textbookInfo": "Tập 2, Trang 36–39",
+      "story": "Cat and Mouse 3 (Gia đình nhà Chuột Chit có 8 phòng)",
+      "focus": "Tổng hợp chủ đề Gia đình (thành viên & tuổi), Ngôi nhà & các phòng, Vị trí đồ vật (`on/under/near/behind`), Đếm số lượng (`How many... are there?`) và Đồ chơi (`Do/Does... have...?`).",
+      "checklist": [
+        {
+          "label": "Gia đình",
+          "detail": "Who's that? — He's/She's my... / How old is your...?",
+          "phrases": [
+            "Who's that? — He's/She's my...",
+            "How old is your...?"
+          ]
+        },
+        {
+          "label": "Ngôi nhà & đồ đạc",
+          "detail": "There's a... / Is there a...? / Are there any...? / How many ... are there?",
+          "phrases": [
+            "There's a...",
+            "Is there a...?",
+            "Are there any...?",
+            "How many ... are there?"
+          ]
+        },
+        {
+          "label": "Vị trí đồ vật",
+          "detail": "Where's...? — It's... / Where are...? — They're...",
+          "phrases": [
+            "Where's...? — It's...",
+            "Where are...? — They're..."
+          ]
+        },
+        {
+          "label": "Đồ chơi",
+          "detail": "Do you have...? / Does he/she have...?",
+          "phrases": [
+            "Do you have...?",
+            "Does he/she have...?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "review-4",
+      "route": "/review-4",
+      "title": "Tổng ôn Units 16 – 20",
+      "book": 2,
+      "emoji": "🌈",
+      "units": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "textbookInfo": "Tập 2, Trang 70–73",
+      "story": "Cat and Mouse 4 (Đi công viên trượt pa-tanh ngày nắng)",
+      "focus": "Tổng hợp chủ đề Thú cưng, Sở thích & số lượng đồ chơi/thú cưng, Thì hiện tại tiếp diễn (`What are you/is he/are they doing?`), Thời tiết và Địa danh 3 miền Việt Nam.",
+      "checklist": [
+        {
+          "label": "Thú cưng & đồ chơi",
+          "detail": "Do you have any pets? / What toys do you like? / How many ... do you have?",
+          "phrases": [
+            "Do you have any pets?",
+            "What toys do you like?",
+            "How many ... do you have?"
+          ]
+        },
+        {
+          "label": "Hoạt động đang diễn ra",
+          "detail": "What are you doing? / What's he/she doing? / What are they doing?",
+          "phrases": [
+            "What are you doing?",
+            "What's he/she doing?",
+            "What are they doing?"
+          ]
+        },
+        {
+          "label": "Thời tiết",
+          "detail": "What's the weather like? — It's sunny/rainy/cloudy/windy...",
+          "phrases": [
+            "What's the weather like? — It's sunny/rainy/cloudy/windy..."
+          ]
+        },
+        {
+          "label": "Địa lý Việt Nam",
+          "detail": "Where's...? — It's in north/central/south Viet Nam. / near / far from",
+          "phrases": [
+            "Where's...? — It's in north/central/south Viet Nam.",
+            "near / far from"
+          ]
+        }
+      ]
+    }
+  ]
+}
